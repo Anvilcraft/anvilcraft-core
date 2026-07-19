@@ -2,9 +2,10 @@
   "required": true,
   "package": "net.anvilcraft.core.mixin",
   "compatibilityLevel": "JAVA_21",
-  "plugin": "net.anvilcraft.core.mixin.MixinLoaderPlugin",
+  "plugin": "net.anvilcraft.core.mixin.MixinConfigPlugin",
   "mixins": [
-    "MixinEndoflameBlockEntity"
+    "MixinEndoflameBlockEntity",
+    "MixinMoLangExtensionsKt"
   ],
   "injectors": {
     "defaultRequire": 1
