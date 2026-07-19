@@ -5,5 +5,7 @@
   "anvilcraft.configuration.modpackMode": "Modpack Mode",
   "anvilcraft.configuration.emberPoweredEndoflame": "Ember powered Endoflame",
   "anvilcraft.configuration.emberFuelTicks": "Ember fuel ticks",
-  "anvilcraft.configuration.disableEndoflameFuel": "Disable Endoflame fuel"
+  "anvilcraft.configuration.disableEndoflameFuel": "Disable Endoflame fuel",
+  "anvilcraft.configuration.useBotaniaMana": "Use Botania mana",
+  "anvilcraft.configuration.manaRatio": "Mana ratio"
 }

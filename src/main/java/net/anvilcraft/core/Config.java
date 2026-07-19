@@ -21,6 +21,14 @@ public class Config {
         public static final ModConfigSpec.BooleanValue DISABLE_ENDOFLAME_FUEL = BUILDER
                         .comment("Should the Endoflame not be able to consume fuel (only use in combination with emberPoweredEndoflame)")
                         .define("disableEndoflameFuel", false);
+        
+        public static final ModConfigSpec.BooleanValue USE_BOTANIA_MANA = BUILDER
+                        .comment("Should Irons Spells and Spellbooks use Botania mana")
+                        .define("useBotaniaMana", false);
+
+        public static final ModConfigSpec.DoubleValue MANA_RATIO = BUILDER
+                        .comment("How much Botania mana should one Irons Spells and Spellbooks mana be equal to")
+                        .defineInRange("manaRatio", () -> 1000.0, 0, Float.MAX_VALUE);
 
         static final ModConfigSpec SPEC = BUILDER.build();
 

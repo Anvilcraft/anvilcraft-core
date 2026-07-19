@@ -5,7 +5,9 @@
   "plugin": "net.anvilcraft.core.mixin.MixinConfigPlugin",
   "mixins": [
     "MixinEndoflameBlockEntity",
-    "MixinMoLangExtensionsKt"
+    "MixinMoLangExtensionsKt",
+    "MixinMagicData",
+    "MixinMagicManager"
   ],
   "injectors": {
     "defaultRequire": 1
