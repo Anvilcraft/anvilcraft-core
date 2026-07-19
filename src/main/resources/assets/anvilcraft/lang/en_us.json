@@ -1,0 +1,9 @@
+{
+  "anvilcraft.configuration.title": "Anvilcraft Core Configs",
+  "anvilcraft.configuration.section.anvilcraft.common.toml": "Anvilcraft Core Configs",
+  "anvilcraft.configuration.section.anvilcraft.common.toml.title": "Anvilcraft Core Configs",
+  "anvilcraft.configuration.modpackMode": "Modpack Mode",
+  "anvilcraft.configuration.emberPoweredEndoflame": "Ember powered Endoflame",
+  "anvilcraft.configuration.emberFuelTicks": "Ember fuel ticks",
+  "anvilcraft.configuration.disableEndoflameFuel": "Disable Endoflame fuel"
+}
