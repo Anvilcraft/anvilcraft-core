@@ -15,3 +15,24 @@ A mod for the Anvilcraft Modpack.
 
 [[mixins]]
 config="${mod_id}.mixins.json"
+
+[[dependencies.anvilcraft]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.anvilcraft]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.anvilcraft]]
+modId = "anvillib"
+type = "required"
+versionRange = "[4.1,)"
+ordering = "NONE"
+side = "BOTH"

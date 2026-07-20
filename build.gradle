@@ -79,6 +79,9 @@ configurations {
 
 repositories {
     maven {
+        url = "https://maven.tilera.xyz/"
+    }
+    maven {
         name = "Modrinth"
         url = "https://api.modrinth.com/maven"
     }
@@ -97,6 +100,7 @@ dependencies {
     implementation "maven.modrinth:s4OWxYQQ:RtvqnbKi" // Irons Spells and Spellbooks
     implementation "maven.modrinth:MdwFAVRL:S1TrAn8c" // Cobblemon
     implementation "vazkii.botania:botania-neoforge-1.21.1:454-SNAPSHOT"
+    implementation "net.anvilcraft:anvillib-21-neoforge:1.1.0"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {

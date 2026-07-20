@@ -4,6 +4,8 @@ import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
 
+import net.anvilcraft.anvillib.event.AddModResourcepacksEvent;
+import net.anvilcraft.anvillib.event.Bus;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.CreativeModeTab;
 import net.neoforged.bus.api.IEventBus;
@@ -38,10 +40,16 @@ public class AnvilcraftCore {
         modEventBus.addListener(this::addCreative);
 
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+
+        Bus.MAIN.register(AddModResourcepacksEvent.class, (event) -> {
+            if (Config.MODPACK_MODE.get()) {
+                event.add(MODID, "modpack");
+            }
+        });
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
-        
+
     }
 
     // Add the example block item to the building blocks tab
