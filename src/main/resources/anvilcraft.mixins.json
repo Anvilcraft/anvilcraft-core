@@ -7,7 +7,8 @@
     "MixinEndoflameBlockEntity",
     "MixinMoLangExtensionsKt",
     "MixinMagicData",
-    "MixinMagicManager"
+    "MixinMagicManager",
+    "MixinItemNameIngredient"
   ],
   "injectors": {
     "defaultRequire": 1

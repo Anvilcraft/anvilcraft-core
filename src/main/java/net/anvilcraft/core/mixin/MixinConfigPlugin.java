@@ -31,6 +31,8 @@ public class MixinConfigPlugin implements IMixinConfigPlugin {
         } else if ("net.anvilcraft.core.mixin.MixinMagicData".equals(mixinClassName)
             || "net.anvilcraft.core.mixin.MixinMagicManager".equals(mixinClassName)) {
             return list.getModFileById("botania") != null && list.getModFileById("irons_spellbooks") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinItemNameIngredient".equals(mixinClassName)) {
+            return list.getModFileById("mantle") != null;
         }
         return true;
     }
