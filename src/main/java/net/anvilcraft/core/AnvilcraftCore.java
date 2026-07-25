@@ -46,6 +46,8 @@ public class AnvilcraftCore {
                 event.add(MODID, "modpack");
             }
         });
+
+        ModpackRecipes.init();
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
