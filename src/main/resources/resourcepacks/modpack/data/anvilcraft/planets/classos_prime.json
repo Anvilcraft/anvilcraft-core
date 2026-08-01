@@ -1,0 +1,10 @@
+{
+  "dimension": "anvilcraft:planet_alpha",
+  "gravity": 9.807,
+  "orbit": "anvilcraft:orbit_classos_prime",
+  "oxygen": true,
+  "solar_power": 16,
+  "solar_system": "anvilcraft:alpha_classos",
+  "temperature": 15,
+  "zone": 1
+}

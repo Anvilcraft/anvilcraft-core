@@ -1,0 +1,13 @@
+{
+  "type": "embers:stamping",
+  "fluid": {
+    "amount": 90,
+    "tag": "c:molten_steel"
+  },
+  "output": {
+    "tag": "c:plates/steel"
+  },
+  "stamp": {
+    "item": "embers:plate_stamp"
+  }
+}

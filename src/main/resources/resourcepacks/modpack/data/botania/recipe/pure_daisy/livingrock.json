@@ -1,0 +1,14 @@
+{
+  "type": "botania:pure_daisy",
+  "input": {
+    "type": "botania:block",
+    "block": "botania:livingrock"
+  },
+  "output": {
+    "type": "botania:state",
+    "state": {
+      "Name": "minecraft:stone"
+    }
+  },
+  "time": 150
+}

@@ -1,0 +1,10 @@
+{
+  "dimension": "anvilcraft:planet_osmior",
+  "gravity": 9.807,
+  "orbit": "anvilcraft:orbit_osmior",
+  "oxygen": true,
+  "solar_power": 16,
+  "solar_system": "anvilcraft:proxmia_delta",
+  "temperature": 15,
+  "zone": 1
+}

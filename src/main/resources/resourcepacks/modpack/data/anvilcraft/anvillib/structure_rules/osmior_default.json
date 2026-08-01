@@ -1,0 +1,5 @@
+{
+    "dimension_selector": "anvilcraft:planet_osmior",
+    "allow": false,
+    "priority": 1
+}

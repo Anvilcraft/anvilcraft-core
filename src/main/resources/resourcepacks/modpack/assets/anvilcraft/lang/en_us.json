@@ -1,0 +1,17 @@
+{
+    "origins.layer.planet": "Starting Planet",
+    "origins.anvilcraft.overworld.name": "Overworld",
+    "origins.anvilcraft.overworld.description": "A planet located at a cosmic intersection. Only from here, other dimensions like the Nether, Aether, Chrono Dawn, Undergrowth oder the vaster Multiverse can be accessed.\nInhabited by Cobblemon.\nUse Create: The Factory Must Grow to achieve space travel.",
+    "origins.anvilcraft.living_planet.name": "Silva Arcana",
+    "origins.anvilcraft.living_planet.description": "A planet made out of magical forests and livingrock. The planet seems to be alive.\nEmber and Grains of Infinity can be extracted from deep underground.\nUse Embers and EnderIO to achieve space travel.",
+    "origins.anvilcraft.osmior.name": "Osmior",
+    "origins.anvilcraft.osmior.description": "A planet with a core made of Osmium.\nAs the only planet in the universe with this resource, inhabitants of the planet can achieve highly advanced tochnology.\nUse Mekanism and Oritech to achieve space travel.",
+    "dimension.anvilcraft.planet_living": "Silva Arcana",
+    "planet.minecraft.overworld": "Overworld",
+    "planet.anvilcraft.planet_living": "Silva Arcana",
+    "planet.twilightforest.twilight_forest": "Silva Penumbra",
+    "planet.eternal_starlight.starlight": "Lumenor Infinitum",
+    "planet.anvilcraft.planet_alpha": "Classos Prime",
+    "planet.anvilcraft.planet_osmior": "Osmior",
+    "planet.anvilcraft.planet_quartzos": "Quartzos"
+}

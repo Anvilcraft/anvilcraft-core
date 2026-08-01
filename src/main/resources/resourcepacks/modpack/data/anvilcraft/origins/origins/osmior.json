@@ -1,0 +1,13 @@
+{
+  "name": "origins.anvilcraft.osmior.name",
+  "description": "origins.anvilcraft.osmior.description",
+  "icon": "mekanism:block_raw_osmium",
+  "impact": "none",
+  "order": 3,
+  "powers": [],
+  "upgrades": [],
+  "tier_powers": [],
+  "spawn_location": {
+    "dimension": "anvilcraft:planet_osmior"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "dimension": "anvilcraft:planet_quartzos",
+  "gravity": 9.807,
+  "orbit": "anvilcraft:orbit_quartzos",
+  "oxygen": true,
+  "solar_power": 20,
+  "solar_system": "anvilcraft:proxmia_delta",
+  "temperature": 40,
+  "zone": 1
+}

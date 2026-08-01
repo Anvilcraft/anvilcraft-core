@@ -1,0 +1,7 @@
+{
+  "type": "forcecraft:add_config_features",
+  "biomes": "#anvilcraft:magical",
+  "enabledConfig": "force_ore",
+  "features": "forcecraft:ore_force",
+  "step": "underground_ores"
+}

@@ -1,0 +1,6 @@
+{
+	"type": "neoforge:add_features",
+	"biomes": "#anvilcraft:empty",
+	"features": "crossroads:ore_tin_triangle",
+	"step": "underground_ores"
+}

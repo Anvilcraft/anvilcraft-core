@@ -1,0 +1,13 @@
+{
+  "type": "embers:stamping",
+  "fluid": {
+    "amount": 90,
+    "tag": "c:molten_steel"
+  },
+  "output": {
+    "tag": "c:ingots/steel"
+  },
+  "stamp": {
+    "item": "embers:ingot_stamp"
+  }
+}

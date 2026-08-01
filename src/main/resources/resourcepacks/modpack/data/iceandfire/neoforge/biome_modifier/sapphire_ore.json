@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#anvilcraft:empty",
+  "features": "iceandfire:sapphire_ore",
+  "step": "underground_ores"
+}

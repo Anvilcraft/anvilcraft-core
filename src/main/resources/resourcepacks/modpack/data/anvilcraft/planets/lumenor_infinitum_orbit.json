@@ -1,0 +1,9 @@
+{
+  "dimension": "anvilcraft:orbit_lumenor_infinitum",
+  "gravity": 0.0,
+  "oxygen": false,
+  "solar_power": 32,
+  "solar_system": "anvilcraft:beta_mystica",
+  "temperature": -270,
+  "zone": 2
+}

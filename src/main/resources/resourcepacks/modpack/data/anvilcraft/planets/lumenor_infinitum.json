@@ -1,0 +1,10 @@
+{
+  "dimension": "eternal_starlight:starlight",
+  "gravity": 9.807,
+  "orbit": "anvilcraft:orbit_lumenor_infinitum",
+  "oxygen": true,
+  "solar_power": 16,
+  "solar_system": "anvilcraft:beta_mystica",
+  "temperature": 15,
+  "zone": 2
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "ars_nouveau:archwood_forest",
+  "features": "integrateddynamics:tree_menril_general",
+  "step": "vegetal_decoration"
+}

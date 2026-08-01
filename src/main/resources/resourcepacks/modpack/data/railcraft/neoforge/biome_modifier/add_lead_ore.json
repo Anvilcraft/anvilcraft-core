@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#anvilcraft:empty",
+  "features": "railcraft:lead_ore",
+  "step": "underground_ores"
+}

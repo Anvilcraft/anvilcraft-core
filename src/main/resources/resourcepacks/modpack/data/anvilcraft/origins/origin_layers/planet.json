@@ -1,0 +1,13 @@
+{
+  "order": 1,
+  "name": "origins.layer.planet",
+  "origins": [
+    "anvilcraft:overworld",
+    "anvilcraft:living_planet",
+    "anvilcraft:osmior"
+  ],
+  "allow_random": true,
+  "auto_choose": false,
+  "hidden": false,
+  "enabled": true
+}

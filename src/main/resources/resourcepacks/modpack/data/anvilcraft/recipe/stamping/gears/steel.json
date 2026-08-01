@@ -1,0 +1,13 @@
+{
+  "type": "embers:stamping",
+  "fluid": {
+    "amount": 180,
+    "tag": "c:molten_steel"
+  },
+  "output": {
+    "tag": "c:gears/steel"
+  },
+  "stamp": {
+    "item": "embers:gear_stamp"
+  }
+}

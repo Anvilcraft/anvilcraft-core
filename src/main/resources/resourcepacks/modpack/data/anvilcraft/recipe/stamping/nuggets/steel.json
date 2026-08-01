@@ -1,0 +1,13 @@
+{
+  "type": "embers:stamping",
+  "fluid": {
+    "amount": 10,
+    "tag": "c:molten_steel"
+  },
+  "output": {
+    "tag": "c:nuggets/steel"
+  },
+  "stamp": {
+    "item": "embers:nugget_stamp"
+  }
+}

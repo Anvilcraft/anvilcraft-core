@@ -1,0 +1,7 @@
+{
+  "type": "projectred_exploration:add_features",
+  "biomes": "#anvilcraft:empty",
+  "configKey": "silver_ore",
+  "features": "projectred_exploration:silver_ore",
+  "step": "underground_ores"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#anvilcraft:empty",
+  "features": "electrodynamics:ore_tin",
+  "step": "underground_ores"
+}

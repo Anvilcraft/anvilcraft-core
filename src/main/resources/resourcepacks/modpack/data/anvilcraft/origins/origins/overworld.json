@@ -1,0 +1,13 @@
+{
+  "name": "origins.anvilcraft.overworld.name",
+  "description": "origins.anvilcraft.overworld.description",
+  "icon": "minecraft:grass_block",
+  "impact": "none",
+  "order": 1,
+  "powers": [],
+  "upgrades": [],
+  "tier_powers": [],
+  "spawn_location": {
+    "dimension": "minecraft:overworld"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "dimension": "anvilcraft:orbit_silva_arcana",
+  "gravity": 0.0,
+  "oxygen": false,
+  "solar_power": 32,
+  "solar_system": "anvilcraft:proxmia_delta",
+  "temperature": -270,
+  "zone": 1
+}

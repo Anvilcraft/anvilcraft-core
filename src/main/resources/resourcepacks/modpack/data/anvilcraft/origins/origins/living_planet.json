@@ -1,0 +1,13 @@
+{
+  "name": "origins.anvilcraft.living_planet.name",
+  "description": "origins.anvilcraft.living_planet.description",
+  "icon": "botania:livingrock",
+  "impact": "none",
+  "order": 2,
+  "powers": [],
+  "upgrades": [],
+  "tier_powers": [],
+  "spawn_location": {
+    "dimension": "anvilcraft:planet_living"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "projectred_exploration:add_features",
+  "biomes": "#anvilcraft:empty",
+  "configKey": "tin_ore",
+  "features": "projectred_exploration:tin_ore",
+  "step": "underground_ores"
+}

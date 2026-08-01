@@ -1,0 +1,6 @@
+{
+  "type" : "neoforge:add_features",
+  "features": "draconicevolution:nether_draconium_ore",
+  "biomes": "#anvilcraft:empty",
+  "step": "underground_ores"
+}

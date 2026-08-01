@@ -1,0 +1,7 @@
+{
+  "type": "forcecraft:add_config_features",
+  "biomes": "#anvilcraft:magical",
+  "enabledConfig": "force_tree",
+  "features": "forcecraft:force_tree",
+  "step": "vegetal_decoration"
+}

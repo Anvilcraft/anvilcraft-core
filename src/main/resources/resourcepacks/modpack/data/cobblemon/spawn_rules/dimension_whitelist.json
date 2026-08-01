@@ -1,0 +1,10 @@
+{
+  "displayName": "dimension whitelist",
+  "enabled": true,
+  "components": [
+    {
+      "type": "location",
+      "allow": "v.dimension_type.is_in('#anvilcraft:has_cobblemon') == 1"
+    }
+  ]
+}

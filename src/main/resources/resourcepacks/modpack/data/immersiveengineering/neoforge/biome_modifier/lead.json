@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#anvilcraft:empty",
+  "features": "immersiveengineering:lead",
+  "step": "underground_ores"
+}

@@ -1,0 +1,6 @@
+{
+    "type": "neoforge:add_features",
+    "biomes": "#anvilcraft:empty",
+    "features": "oritech:resource_node_common",
+    "step": "top_layer_modification"
+  }

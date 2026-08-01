@@ -1,0 +1,6 @@
+{
+    "dimension_selector": "anvilcraft:planet_osmior",
+    "structure_selector": "#anvilcraft:osmior_whitelist",
+    "allow": true,
+    "priority": 10
+}
