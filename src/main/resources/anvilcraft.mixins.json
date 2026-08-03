@@ -8,7 +8,11 @@
     "MixinMoLangExtensionsKt",
     "MixinMagicData",
     "MixinMagicManager",
-    "MixinItemNameIngredient"
+    "MixinItemNameIngredient",
+    "MixinCobblemonStructures",
+    "MixinActuallyVillages",
+    "MixinComponentWorkshop",
+    "MixinVillages"
   ],
   "injectors": {
     "defaultRequire": 1

@@ -1,0 +1,6 @@
+{
+    "dimension_selector": "minecraft:overworld",
+    "structure_selector": "#anvilcraft:overworld_only",
+    "allow": true,
+    "priority": 10
+}

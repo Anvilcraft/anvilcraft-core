@@ -26,13 +26,20 @@ public class MixinConfigPlugin implements IMixinConfigPlugin {
         LoadingModList list = LoadingModList.get();
         if ("net.anvilcraft.core.mixin.MixinEndoflameBlockEntity".equals(mixinClassName)) {
             return list.getModFileById("botania") != null && list.getModFileById("embers") != null;
-        } else if ("net.anvilcraft.core.mixin.MixinMoLangExtensionsKt".equals(mixinClassName)) {
+        } else if ("net.anvilcraft.core.mixin.MixinMoLangExtensionsKt".equals(mixinClassName)
+            || "net.anvilcraft.core.mixin.MixinCobblemonStructures".equals(mixinClassName)) {
             return list.getModFileById("cobblemon") != null;
         } else if ("net.anvilcraft.core.mixin.MixinMagicData".equals(mixinClassName)
             || "net.anvilcraft.core.mixin.MixinMagicManager".equals(mixinClassName)) {
             return list.getModFileById("botania") != null && list.getModFileById("irons_spellbooks") != null;
         } else if ("net.anvilcraft.core.mixin.MixinItemNameIngredient".equals(mixinClassName)) {
             return list.getModFileById("mantle") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinActuallyVillages".equals(mixinClassName)) {
+            return list.getModFileById("actuallyadditions") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinComponentWorkshop".equals(mixinClassName)) {
+            return list.getModFileById("railcraft") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinVillages".equals(mixinClassName)) {
+            return list.getModFileById("immersiveengineering") != null;
         }
         return true;
     }
