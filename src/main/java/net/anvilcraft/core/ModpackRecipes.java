@@ -2,15 +2,11 @@ package net.anvilcraft.core;
 
 import net.anvilcraft.anvillib.event.Bus;
 import net.anvilcraft.anvillib.recipe.RecipesEvent;
-import net.minecraft.core.NonNullList;
+import net.anvilcraft.anvillib.recipe.ShapelessRecipeBuilder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.crafting.CraftingBookCategory;
-import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraft.world.item.crafting.RecipeHolder;
-import net.minecraft.world.item.crafting.ShapelessRecipe;
 
 public class ModpackRecipes {
 
@@ -24,12 +20,11 @@ public class ModpackRecipes {
         ev.removeRecipesMatching((r) -> r.id().getNamespace().equals("projecte"));
 
         TagKey<Item> resin = TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", "resin"));
-        ev.registerRecipe(new RecipeHolder<>(ResourceLocation.fromNamespaceAndPath("anvilcraft", "resin_fragment"), new ShapelessRecipe(
-            "", 
-            CraftingBookCategory.MISC, 
-            Items.RESIN_FRAGMENT.get().getDefaultInstance(), 
-            NonNullList.withSize(9, Ingredient.of(resin))
-        )));
+        ev.registerRecipe(
+            new ShapelessRecipeBuilder(AnvilcraftCore.id("resin_fragment"), Items.RESIN_FRAGMENT.get().getDefaultInstance())
+            .repeat(9, srb -> srb.ingredient(resin))
+            .build()
+        );
 
     }
     
