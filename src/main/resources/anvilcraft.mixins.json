@@ -17,8 +17,11 @@
   "client": [
     "client.AccessorLoadingOverlay",
     "client.MixinLoadingOverlay",
+    "client.MixinLogoRenderer",
     "client.MixinMinecraft",
-    "client.MixinNeoforgeLoadingOverlay"
+    "client.MixinNeoforgeLoadingOverlay",
+    "client.MixinPanoramaRenderer",
+    "client.MixinScreen"
   ],
   "injectors": {
     "defaultRequire": 1
