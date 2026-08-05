@@ -95,14 +95,14 @@ repositories {
 }
 
 dependencies {
-    implementation "maven.modrinth:TKB6INcv:lEeNuwlW" // Ars Nouveau
-    implementation "maven.modrinth:8znVCTxA:yEfk1dj8" // Embers
-    implementation "maven.modrinth:s4OWxYQQ:RtvqnbKi" // Irons Spells and Spellbooks
-    implementation "maven.modrinth:MdwFAVRL:S1TrAn8c" // Cobblemon
-    implementation "maven.modrinth:rO6kKst6:BrIwB6GH" // Railcraft
-    implementation "maven.modrinth:4K7Q3nqd:iNeJmgFj" // Actually Additions
-    implementation "maven.modrinth:tIm2nV03:uNRARSH2" // Immersive Engineering
-    implementation "vazkii.botania:botania-neoforge-1.21.1:454-SNAPSHOT"
+    compileOnly "maven.modrinth:TKB6INcv:lEeNuwlW" // Ars Nouveau
+    compileOnly "maven.modrinth:8znVCTxA:yEfk1dj8" // Embers
+    compileOnly "maven.modrinth:s4OWxYQQ:RtvqnbKi" // Irons Spells and Spellbooks
+    compileOnly "maven.modrinth:MdwFAVRL:S1TrAn8c" // Cobblemon
+    compileOnly "maven.modrinth:rO6kKst6:BrIwB6GH" // Railcraft
+    compileOnly "maven.modrinth:4K7Q3nqd:iNeJmgFj" // Actually Additions
+    compileOnly "maven.modrinth:tIm2nV03:uNRARSH2" // Immersive Engineering
+    compileOnly "vazkii.botania:botania-neoforge-1.21.1:454-SNAPSHOT"
     implementation "net.anvilcraft:anvillib-21-neoforge:1.2.0"
 }
 

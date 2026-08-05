@@ -61,7 +61,7 @@ public class MixinConfigPlugin implements IMixinConfigPlugin {
 
     @Override
     public void postApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
-        
+        System.out.println("ALEC: " + targetClassName + " " + mixinClassName);
     }
     
 }
