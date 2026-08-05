@@ -7,5 +7,14 @@
   "anvilcraft.configuration.emberFuelTicks": "Ember fuel ticks",
   "anvilcraft.configuration.disableEndoflameFuel": "Disable Endoflame fuel",
   "anvilcraft.configuration.useBotaniaMana": "Use Botania mana",
-  "anvilcraft.configuration.manaRatio": "Mana ratio"
+  "anvilcraft.configuration.manaRatio": "Mana ratio",
+  "itemGroup.anvilcraft": "Anvilcraft",
+  "item.anvilcraft.blazing_fragment": "Blazing Fragment",
+  "item.anvilcraft.sculk_fragment": "Sculk Fragment",
+  "item.anvilcraft.prismarine_fragment": "Prismarine Fragment",
+  "item.anvilcraft.sun_fragment": "Sun Fragment",
+  "item.anvilcraft.ominous_fragment": "Ominous Fragment",
+  "item.anvilcraft.ancient_fragment": "Ancient Fragment",
+  "item.anvilcraft.resin_fragment": "Resin Fragment",
+  "item.anvilcraft.nether_star_fragment": "Nether Star Fragment"
 }
