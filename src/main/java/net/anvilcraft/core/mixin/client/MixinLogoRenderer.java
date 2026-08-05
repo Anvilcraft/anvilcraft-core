@@ -6,7 +6,7 @@ import net.minecraft.client.gui.components.LogoRenderer;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
 
-@Mixin(LogoRenderer.class)
+@Mixin(value = LogoRenderer.class, priority = 900)
 public class MixinLogoRenderer {
     @Overwrite
     public void renderLogo(
