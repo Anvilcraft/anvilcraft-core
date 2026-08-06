@@ -13,5 +13,9 @@
     "planet.eternal_starlight.starlight": "Lumenor Infinitum",
     "planet.anvilcraft.planet_alpha": "Classos Prime",
     "planet.anvilcraft.planet_osmior": "Osmior",
-    "planet.anvilcraft.planet_quartzos": "Quartzos"
+    "planet.anvilcraft.planet_quartzos": "Quartzos",
+    "item.endrem.alec_eye": "Eye of the mighty Alec",
+    "item.endrem.realms_eye": "Eye of the Realms",
+    "item.endrem.debug_eye": "Debug Eye",
+    "item.endrem.multiverse_eye": "Eye of the Multiverse"
 }
