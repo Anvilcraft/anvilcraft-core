@@ -3,6 +3,7 @@ package net.anvilcraft.core;
 import java.util.function.Predicate;
 import net.anvilcraft.anvillib.Util;
 import net.anvilcraft.anvillib.event.Bus;
+import net.anvilcraft.anvillib.recipe.InputReplaceRecipeMapper;
 import net.anvilcraft.anvillib.recipe.RecipesEvent;
 import net.anvilcraft.anvillib.recipe.ShapedRecipeBuilder;
 import net.anvilcraft.anvillib.recipe.ShapelessRecipeBuilder;
@@ -12,6 +13,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.crafting.RecipeHolder;
 
@@ -116,6 +118,8 @@ public class ModpackRecipes {
             foreignRecipePredicate("beyonddimensions:unstable_space_time_fragment")
         );
         ev.removeRecipesMatching(foreignRecipePredicate("beyonddimensions:net_creater"));
+
+        miningGadgetsRecipes(ev);
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
@@ -131,5 +135,224 @@ public class ModpackRecipes {
         try {
             return recipe.getResultItem(RegistryAccess.EMPTY);
         } catch (Exception e) { return null; }
+    }
+
+    private static void miningGadgetsRecipes(RecipesEvent ev) {
+        // Tools
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "mininggadget_simple"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("mininggadget_1"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("dtf", "dpb", "dtf")
+                   .ingredient('d', net.minecraft.world.item.Items.DIAMOND)
+                   .ingredient('b', "powah:battery_basic")
+                   .ingredient('t', "justdirethings:template_ferricore")
+                   .ingredient('f', "justdirethings:ferricore_ingot")
+                   .ingredient('p', "justdirethings:ferricore_pickaxe")
+                   .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "mininggadget_fancy"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("mininggadget_2"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("dtf", "dpb", "dtf")
+                   .ingredient('d', net.minecraft.world.item.Items.DIAMOND)
+                   .ingredient('b', "powah:battery_niotic")
+                   .ingredient('t', "justdirethings:template_blazegold")
+                   .ingredient('f', "justdirethings:blazegold_ingot")
+                   .ingredient('p', "justdirethings:blazegold_pickaxe")
+                   .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "mininggadget"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("mininggadget_3"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("dtf", "dpb", "dtf")
+                   .ingredient('d', net.minecraft.world.item.Items.NETHERITE_INGOT)
+                   .ingredient('b', "powah:battery_spirited")
+                   .ingredient('t', "justdirethings:template_celestigem")
+                   .ingredient('f', "justdirethings:celestigem")
+                   .ingredient('p', "justdirethings:celestigem_pickaxe")
+                   .build()
+        );
+
+        // Upgrades
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_size_1"),
+            new InputReplaceRecipeMapper()
+                .replace(
+                    "minecraft:diamond_block",
+                    Util.ingredientFromString("justdirethings:celestigem_block")
+                )
+                .replace(
+                    "minecraft:diamond_pickaxe",
+                    Util.ingredientFromString("justdirethings:celestigem_pickaxe")
+                )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_size_2"),
+            new InputReplaceRecipeMapper()
+                .replace(
+                    "minecraft:diamond_block",
+                    Util.ingredientFromString("justdirethings:celestigem_block")
+                )
+                .replace(
+                    "minecraft:netherite_block",
+                    Util.ingredientFromString("justdirethings:eclipsealloy_block")
+                )
+                .replace(
+                    "minecraft:netherite_pickaxe",
+                    Util.ingredientFromString("justdirethings:eclipsealloy_pickaxe")
+                )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_size_3"),
+            new InputReplaceRecipeMapper()
+                .replace(
+                    "minecraft:netherite_block",
+                    Util.ingredientFromString("justdirethings:eclipsealloy_block")
+                )
+                .replace(
+                    "minecraft:netherite_pickaxe",
+                    Util.ingredientFromString("justdirethings:eclipsealloy_pickaxe")
+                )
+                .replace(
+                    "#c:ender_pearls",
+                    Util.ingredientFromString("justdirethings:time_crystal")
+                )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_silk"),
+            new InputReplaceRecipeMapper()
+                .replace(
+                    "minecraft:golden_apple",
+                    Ingredient.of(net.minecraft.world.item.Items.ENCHANTED_GOLDEN_APPLE)
+                )
+                .replace(
+                    "#c:ingots/gold",
+                    Util.ingredientFromString("justdirethings:blazegold_ingot")
+                )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_light_placer"),
+            new InputReplaceRecipeMapper().replace(
+                "minecraft:glowstone_dust",
+                Util.ingredientFromString("justdirethings:blazegold_ingot")
+            )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_fortune_1"),
+            new InputReplaceRecipeMapper().replace(
+                "minecraft:iron_block",
+                Util.ingredientFromString("justdirethings:ferricore_block")
+            )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_fortune_2"),
+            new InputReplaceRecipeMapper()
+                .replace(
+                    "minecraft:gold_block",
+                    Util.ingredientFromString("justdirethings:blazegold_block")
+                )
+                .replace(
+                    "minecraft:lapis_block",
+                    Util.ingredientFromString("actuallyadditions:empowered_palis_crystal_block")
+                )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_fortune_3"),
+            new InputReplaceRecipeMapper()
+                .replace(
+                    "minecraft:diamond",
+                    Util.ingredientFromString("justdirethings:celestigem_block")
+                )
+                .replace(
+                    "minecraft:lapis_block",
+                    Util.ingredientFromString("mekanismadditions:blue_plastic")
+                )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_range_1"),
+            new InputReplaceRecipeMapper().replace(
+                "minecraft:diamond",
+                Util.ingredientFromString("justdirethings:ferricore_ingot")
+            )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_range_2"),
+            new InputReplaceRecipeMapper().replace(
+                "minecraft:emerald",
+                Util.ingredientFromString("justdirethings:blazegold_ingot")
+            )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_range_3"),
+            new InputReplaceRecipeMapper()
+                .replace(
+                    "minecraft:emerald_block",
+                    Util.ingredientFromString("justdirethings:celestigem")
+                )
+                .replace(
+                    "minecraft:diamond_block",
+                    Util.ingredientFromString("justdirethings:celestigem")
+                )
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_battery_1"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("mininggadgets_upgrade_battery_1"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("xxx", "xtx", "xxx")
+                   .ingredient('x', "powah:capacitor_basic")
+                   .ingredient('t', "mininggadgets:upgrade_empty")
+                   .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_battery_2"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("mininggadgets_upgrade_battery_2"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("xxx", "xtx", "xxx")
+                   .ingredient('x', "powah:capacitor_hardened")
+                   .ingredient('t', "mininggadgets:upgrade_battery_1")
+                   .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_battery_3"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("mininggadgets_upgrade_battery_3"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("xxx", "xtx", "xxx")
+                   .ingredient('x', "powah:capacitor_niotic")
+                   .ingredient('t', "mininggadgets:upgrade_battery_2")
+                   .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mininggadgets", "upgrade_magnet"),
+            new InputReplaceRecipeMapper()
+                .replace(
+                    "#c:ingots/iron",
+                    Util.ingredientFromString("justdirethings:ferricore_ingot")
+                )
+                .replace(
+                    "#c:ingots/gold",
+                    Util.ingredientFromString("justdirethings:blazegold_ingot")
+                )
+        );
     }
 }
