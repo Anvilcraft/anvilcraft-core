@@ -120,6 +120,7 @@ public class ModpackRecipes {
         ev.removeRecipesMatching(foreignRecipePredicate("beyonddimensions:net_creater"));
 
         miningGadgetsRecipes(ev);
+        buildingGadgetsRecipes(ev);
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
@@ -354,5 +355,45 @@ public class ModpackRecipes {
                     Util.ingredientFromString("justdirethings:blazegold_ingot")
                 )
         );
+    }
+
+    private static void buildingGadgetsRecipes(RecipesEvent ev) {
+        var mapper = new InputReplaceRecipeMapper()
+                         .replace(
+                             i
+                             -> i.test(new ItemStack(net.minecraft.world.item.Items.IRON_INGOT)),
+                             Util.ingredientFromString("justdirethings:ferricore_ingot")
+                         )
+                         .replace(
+                             i
+                             -> i.test(new ItemStack(net.minecraft.world.item.Items.DIAMOND)),
+                             Util.ingredientFromString("justdirethings:blazegold_ingot")
+                         )
+                         .replace(
+                             i
+                             -> i.test(new ItemStack(net.minecraft.world.item.Items.EMERALD)),
+                             Util.ingredientFromString("justdirethings:celestigem")
+                         )
+                         .replace(
+                             i
+                             -> i.test(new ItemStack(net.minecraft.world.item.Items.REDSTONE)),
+                             Util.ingredientFromString("actuallyadditions:restonia_crystal")
+                         )
+                         .replace(
+                             i
+                             -> i.test(new ItemStack(net.minecraft.world.item.Items.LAPIS_LAZULI)),
+                             Util.ingredientFromString("actuallyadditions:palis_crystal")
+                         );
+
+        var gadgets = new String[] {
+            "gadget_building",  "gadget_exchanging",  "gadget_copy_paste",
+            "gadget_cut_paste", "gadget_destruction",
+        };
+        for (var gadget : gadgets) {
+            ev.mapRecipeID(
+                ResourceLocation.fromNamespaceAndPath("buildinggadgets2", gadget),
+                mapper
+            );
+        }
     }
 }
