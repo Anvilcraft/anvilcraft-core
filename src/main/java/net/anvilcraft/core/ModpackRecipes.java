@@ -92,6 +92,11 @@ public class ModpackRecipes {
         ev.removeRecipesMatching(foreignRecipePredicate("appgen:origination_processor"));
         ev.removeRecipesMatching(foreignRecipePredicate("advanced_ae:quantum_processor"));
 
+        ev.removeRecipesMatching(foreignRecipePredicate("electrodynamics:circuitbasic"));
+        ev.removeRecipesMatching(foreignRecipePredicate("electrodynamics:circuitadvanced"));
+        ev.removeRecipesMatching(foreignRecipePredicate("electrodynamics:circuitelite"));
+        ev.removeRecipesMatching(foreignRecipePredicate("electrodynamics:circuitultimate"));
+
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
