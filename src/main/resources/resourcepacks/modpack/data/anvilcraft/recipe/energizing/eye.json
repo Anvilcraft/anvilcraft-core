@@ -1,0 +1,25 @@
+{
+  "type": "powah:energizing",
+  "energy": 1000000,
+  "ingredients": [
+    {
+      "item": "antarchy:lucid_eye"
+    },
+    {
+      "item": "cataclysm:abyssal_egg"
+    },
+    {
+      "item": "fdbosses:fire_and_ice_core"
+    },
+    {
+      "item": "fdbosses:lightning_core"
+    },
+    {
+      "item": "the_bumblezone:royal_jelly_block"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "antarchy:vortex_eye"
+  }
+}

@@ -79,6 +79,41 @@ public class ModpackRecipes {
                 .build()
         );
 
+        ev.registerRecipe(
+            new ShapedRecipeBuilder(AnvilcraftCore.id("eye_placegolder_1"), Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")))
+            .ingredient('u', "eternal_starlight:unrealium_ingot")
+            .ingredient('e', "botania:elementium_ingot")
+            .ingredient('a', "eternal_starlight:aethersent_ingot")
+            .ingredient('d', "#iceandfire:dragon_steels")
+            .ingredient('n', "twilightforest:naga_scale")
+            .ingredient('p', "eternal_starlight:tenacious_petal")
+            .ingredient('b', "twilightforest:fiery_blood")
+            .ingredient('t', "twilightforest:fiery_tears")
+            .ingredient('s', "eternal_starlight:seeking_eye")
+            .pattern("une", "bst", "apd")
+            .build()
+        );
+
+        ev.registerRecipe(
+            new ShapedRecipeBuilder(AnvilcraftCore.id("eye_placegolder_2"), Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")))
+            .ingredient('c', "iceandfire:cyclops_eye")
+            .ingredient('t', "iceandfire:siren_tear")
+            .ingredient('h', "iceandfire:hydra_heart")
+            .ingredient('e', "cataclysm:essence_of_the_storm")
+            .ingredient('s', "iceandfire:sea_serpent_scales_blue")
+            .ingredient('l', "cataclysm:lacrima")
+            .pattern("ltl", "ecs", "lhl")
+            .build()
+        );
+
+        ev.registerRecipe(
+            new ShapedRecipeBuilder(AnvilcraftCore.id("eye_placegolder_3"), Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")))
+            .ingredient('e', "butchery:eye")
+            .ingredient('t', "sandworm_mod:sandworm_tooth")
+            .pattern("ttt", "tet", "ttt")
+            .build()
+        );
+
         ev.mapRecipeID(
             ResourceLocation.fromNamespaceAndPath("cataclysm", "abyssal_sacrifice"),
             r
@@ -278,7 +313,7 @@ public class ModpackRecipes {
                 )
                 .replace(
                     "minecraft:lapis_block",
-                    Util.ingredientFromString("mekanismadditions:blue_plastic")
+                    Util.ingredientFromString("actuallyadditions:empowered_palis_crystal_block")
                 )
         );
         ev.mapRecipeID(

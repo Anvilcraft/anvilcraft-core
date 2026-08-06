@@ -1,0 +1,26 @@
+{
+  "type": "ftbstuff:jar",
+  "input_fluids": [
+    {
+      "amount": 4000,
+      "fluid": "liquidsource:source"
+    },
+    {
+      "amount": 4000,
+      "fluid": "embers:molten_dawnstone"
+    }
+  ],
+  "input_items": [
+    {
+      "count": 4,
+      "item": "enderio:ender_crystal"
+    }
+  ],
+  "output_items": [
+    {
+      "count": 1,
+      "id": "antarchy:vortex_eye"
+    }
+  ],
+  "temperature": "superheated"
+}
