@@ -1,0 +1,59 @@
+{
+    "type": "modern_industrialization:assembler",
+    "eu": 32,
+    "duration": 1000,
+    "item_inputs": [
+        {
+            "item": "projecte:red_matter",
+            "amount": 16
+        },
+        {
+            "item": "modern_industrialization:quantum_upgrade",
+            "amount": 1
+        },
+        {
+            "item": "mekanism:teleportation_core",
+            "amount": 4
+        },
+        {
+            "item": "oritech:heisenberg_compensator",
+            "amount": 4
+        },
+        {
+            "item": "advanced_ae:quantum_alloy",
+            "amount": 16
+        },
+        {
+            "item": "beyonddimensions:stable_space_time_fragment",
+            "amount": 2
+        },
+        {
+            "item": "actuallyadditions:empowered_emeradic_crystal",
+            "amount": 32
+        },
+        {
+            "item": "justdirethings:time_crystal",
+            "amount": 16
+        }
+    ],
+    "fluid_inputs": [
+        {
+            "fluid": "modern_industrialization:uu_matter",
+            "amount": 500
+        },
+        {
+            "fluid": "oritech:still_strange_matter",
+            "amount": 500
+        }
+    ],
+    "item_outputs": [
+        {
+            "item": "beyonddimensions:net_creater",
+            "amount": 1
+        },
+        {
+            "item": "beyonddimensions:shattered_space_time_crystallization",
+            "amount": 4
+        }
+    ]
+}

@@ -97,6 +97,9 @@ public class ModpackRecipes {
         ev.removeRecipesMatching(foreignRecipePredicate("electrodynamics:circuitelite"));
         ev.removeRecipesMatching(foreignRecipePredicate("electrodynamics:circuitultimate"));
 
+        ev.removeRecipesMatching(foreignRecipePredicate("beyonddimensions:unstable_space_time_fragment"));
+        ev.removeRecipesMatching(foreignRecipePredicate("beyonddimensions:net_creater"));
+
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
