@@ -1,0 +1,19 @@
+{
+    "type": "enderio:alloy_smelting",
+    "energy": 32000,
+    "experience": 2,
+    "inputs": [
+        {
+            "count": 1,
+            "item": "chronodawn:enhanced_clockstone"
+        },
+        {
+            "count": 1,
+            "tag": "c:ingots/steel"
+        }
+    ],
+    "output": {
+        "count": 2,
+        "id": "tempad:time_steel"
+    }
+}

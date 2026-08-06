@@ -280,6 +280,11 @@ public class ModpackRecipes {
         laserioRecipes(ev);
         dysonCubeProjectRecipes(ev);
         rftoolsRecipes(ev);
+        tempadRecipes(ev);
+        shrinkRecipes(ev);
+        superFactoryManagerRecipes(ev);
+        hostileNeuralNetworksRecipes(ev);
+        mffsRecipes(ev);
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
@@ -655,6 +660,108 @@ public class ModpackRecipes {
                    .ingredient('g', net.minecraft.world.item.Items.GOLD_INGOT)
                    .ingredient('r', net.minecraft.world.item.Items.REDSTONE_BLOCK)
                    .build()
+        );
+    }
+
+    private static void tempadRecipes(RecipesEvent ev) {
+        // re-added in JSON
+        ev.removeRecipesMatching(foreignRecipePredicate("tempad:time_steel"));
+
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("tempad", "tempad"),
+            new InputReplaceRecipeMapper()
+                .replace("minecraft:redstone_lamp", "mekanism:ultimate_control_circuit")
+        );
+
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("tempad", "workstation"),
+            new InputReplaceRecipeMapper()
+                .replace("#c:gems/quartz", "mekanism:ultimate_control_circuit")
+        );
+    }
+
+    private static void shrinkRecipes(RecipesEvent ev) {
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("shrink", "shrinking_device"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("shrink_shrinking_device"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("cpc", "csc", "cbc")
+                   .ingredient('c', "pneumaticcraft:ingot_iron_compressed")
+                   .ingredient('p', "#ae2:illuminated_panel")
+                   .ingredient('s', "ae2:singularity")
+                   .ingredient('b', "powah:battery_blazing")
+                   .build()
+        );
+    }
+
+    private static void superFactoryManagerRecipes(RecipesEvent ev) {
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("sfm", "cable"),
+            new InputReplaceRecipeMapper().replace(
+                "minecraft:light_weighted_pressure_plate",
+                "integrateddynamics:crystalized_menril_block"
+            )
+        );
+
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("sfm", "network_tool"),
+            new InputReplaceRecipeMapper()
+                .replace("minecraft:iron_ingot", "integrateddynamics:crystalized_menril_chunk")
+        );
+    }
+
+    private static void hostileNeuralNetworksRecipes(RecipesEvent ev) {
+        var mapper = new InputReplaceRecipeMapper()
+                         .replace("#c:obsidians", "cyberspace:virtual_machine_core")
+                         .replace("minecraft:comparator", "mekanism:ultimate_control_circuit");
+
+        for (var machine : new String[] { "sim_chamber", "loot_fabricator", "data_center" }) {
+            ev.mapRecipeID(
+                ResourceLocation.fromNamespaceAndPath("hostilenetworks", machine),
+                mapper
+            );
+        }
+
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("hostilenetworks", "deep_learner"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("hostilenetworks_deep_learner"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("odo", "pDp", "oso")
+                   .ingredient('d', "#ae2:illuminated_panel")
+                   .ingredient('o', "mekanism:ingot_refined_obsidian")
+                   .ingredient('s', "justdirethings:sensort2")
+                   .ingredient('p', "ae2:engineering_processor")
+                   .ingredient('D', "computercraft:disk_drive")
+                   .build()
+        );
+
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("hostilenetworks", "framework"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("hostilenetworks_blank_data_model"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("ege", "gSg", "ooo")
+                   .ingredient('S', "ae2:spatial_cell_component_2")
+                   .ingredient('o', "mekanism:ingot_refined_obsidian")
+                   .ingredient('e', net.minecraft.world.item.Items.ENDER_EYE)
+                   .ingredient('g', net.minecraft.world.item.Items.TINTED_GLASS)
+                   .build()
+        );
+    }
+
+    public static void mffsRecipes(RecipesEvent ev) {
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("mffs", "focus_matrix"),
+            new InputReplaceRecipeMapper()
+                .replace("#c:gems/diamond", "mekanism:elite_control_circuit")
         );
     }
 }
