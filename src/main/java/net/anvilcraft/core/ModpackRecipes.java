@@ -163,6 +163,32 @@ public class ModpackRecipes {
         );
         ev.removeRecipesMatching(foreignRecipePredicate("beyonddimensions:net_creater"));
 
+        ev.removeRecipesMatching(r -> r.id().getPath().startsWith("crafting/alloy/"));
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("oritech", "motor/motorcraft"), 
+            new InputReplaceRecipeMapper().replace("#c:ingots/nickel", "#c:ingots/osmium")
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("oritech", "crafting/magnet"), 
+            new InputReplaceRecipeMapper().replace("#c:ingots/nickel", "#c:ingots/osmium")
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("oritech", "crafting/pulverizer"), 
+            new InputReplaceRecipeMapper().replace("#c:ingots/nickel", "#c:ingots/osmium")
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("oritech", "crafting/pulverizeralt"), 
+            new InputReplaceRecipeMapper().replace("#c:ingots/nickel", "#c:ingots/osmium")
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("oritech", "crafting/basicgen"), 
+            new InputReplaceRecipeMapper().replace("#c:ingots/nickel", "#c:ingots/osmium")
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("oritech", "crafting/smallstorage"), 
+            new InputReplaceRecipeMapper().replace("#c:ingots/nickel", "#c:ingots/osmium")
+        );
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
