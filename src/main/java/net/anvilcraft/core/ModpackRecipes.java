@@ -199,6 +199,80 @@ public class ModpackRecipes {
         ev.removeRecipesMatching(foreignRecipePredicate("ad_astra:water_pump"));
         ev.removeRecipesMatching(foreignRecipePredicate("ad_astra:energizer"));
 
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("steampowered", "brass_flywheel"), 
+            r -> new ShapedRecipeBuilder(AnvilcraftCore.id("brass_flywheel"), r.value().getResultItem(RegistryAccess.EMPTY))
+                .ingredient('B', "#c:ingots/brass")
+                .ingredient('C', "create:brass_casing")
+                .pattern("BBB", "BCB", "BBB")
+                .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("steampowered", "bronze_flywheel"), 
+            r -> new ShapedRecipeBuilder(AnvilcraftCore.id("bronze_flywheel"), r.value().getResultItem(RegistryAccess.EMPTY))
+                .ingredient('B', "#steampowered:bronze")
+                .ingredient('C', "create:copper_casing")
+                .pattern("BBB", "BCB", "BBB")
+                .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("steampowered", "cast_iron_flywheel"), 
+            r -> new ShapedRecipeBuilder(AnvilcraftCore.id("cast_iron_flywheel"), r.value().getResultItem(RegistryAccess.EMPTY))
+                .ingredient('B', "#c:ingots/iron")
+                .ingredient('C', "create:copper_casing")
+                .pattern("BBB", "BCB", "BBB")
+                .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("steampowered", "steel_flywheel"), 
+            r -> new ShapedRecipeBuilder(AnvilcraftCore.id("steel_flywheel"), r.value().getResultItem(RegistryAccess.EMPTY))
+                .ingredient('B', "#c:ingots/steel")
+                .ingredient('C', "tfmg:steel_casing")
+                .pattern("BBB", "BCB", "BBB")
+                .build()
+        );
+
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("steampowered", "furnace_engine"), 
+            r -> new ShapedRecipeBuilder(AnvilcraftCore.id("furnace_engine"), r.value().getResultItem(RegistryAccess.EMPTY))
+                .ingredient('P', "#c:plates/brass")
+                .ingredient('B', "#c:ingots/brass")
+                .ingredient('I', "minecraft:piston")
+                .ingredient('C', "create:brass_casing")
+                .pattern("PPB", "PCI", "PPB")
+                .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("steampowered", "bronze_steam_engine"), 
+            r -> new ShapedRecipeBuilder(AnvilcraftCore.id("bronze_steam_engine"), r.value().getResultItem(RegistryAccess.EMPTY))
+                .ingredient('P', "#steampowered:bronzeplate")
+                .ingredient('B', "#steampowered:bronze")
+                .ingredient('I', "minecraft:piston")
+                .ingredient('C', "create:fluid_pipe")
+                .pattern("PCB", "PCI", "PCB")
+                .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("steampowered", "cast_iron_steam_engine"), 
+            r -> new ShapedRecipeBuilder(AnvilcraftCore.id("cast_iron_steam_engine"), r.value().getResultItem(RegistryAccess.EMPTY))
+                .ingredient('P', "#c:plates/iron")
+                .ingredient('B', "#c:ingots/iron")
+                .ingredient('I', "minecraft:piston")
+                .ingredient('C', "create:fluid_pipe")
+                .pattern("PCB", "PCI", "PCB")
+                .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("steampowered", "steel_steam_engine"), 
+            r -> new ShapedRecipeBuilder(AnvilcraftCore.id("steel_steam_engine"), r.value().getResultItem(RegistryAccess.EMPTY))
+                .ingredient('P', "#c:plates/steel")
+                .ingredient('B', "#c:ingots/steel")
+                .ingredient('I', "minecraft:piston")
+                .ingredient('C', "create:fluid_pipe")
+                .pattern("PCB", "PCI", "PCB")
+                .build()
+        );
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
