@@ -1,0 +1,17 @@
+{
+    "type": "mekanism:nucleosynthesizing",
+    "chemical_input": {
+        "amount": 4000,
+        "chemical": "mekanism:antimatter"
+    },
+    "duration": 2000,
+    "item_input": {
+        "count": 1,
+        "item": "projecte:dark_matter"
+    },
+    "output": {
+        "count": 1,
+        "id": "projecte:red_matter"
+    },
+    "per_tick_usage": false
+}

@@ -1,0 +1,16 @@
+{
+    "type": "mekanism:injecting",
+    "chemical_input": {
+        "amount": 10,
+        "chemical": "mekanismgenerators:tritium"
+    },
+    "item_input": {
+        "count": 1,
+        "item": "nuclearscience:celldarkmatter"
+    },
+    "output": {
+        "count": 1,
+        "id": "projecte:dark_matter"
+    },
+    "per_tick_usage": false
+}
