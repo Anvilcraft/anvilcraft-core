@@ -79,40 +79,49 @@ public class ModpackRecipes {
                 .build()
         );
 
-        ev.registerRecipe(
-            new ShapedRecipeBuilder(AnvilcraftCore.id("eye_placegolder_1"), Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")))
-            .ingredient('u', "eternal_starlight:unrealium_ingot")
-            .ingredient('e', "botania:elementium_ingot")
-            .ingredient('a', "eternal_starlight:aethersent_ingot")
-            .ingredient('d', "#iceandfire:dragon_steels")
-            .ingredient('n', "twilightforest:naga_scale")
-            .ingredient('p', "eternal_starlight:tenacious_petal")
-            .ingredient('b', "twilightforest:fiery_blood")
-            .ingredient('t', "twilightforest:fiery_tears")
-            .ingredient('s', "eternal_starlight:seeking_eye")
-            .pattern("une", "bst", "apd")
-            .build()
-        );
+        ev.registerRecipe(new ShapedRecipeBuilder(
+                              AnvilcraftCore.id("eye_placegolder_1"),
+                              Util.stackFromRegistry(
+                                  ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")
+                              )
+        )
+                              .ingredient('u', "eternal_starlight:unrealium_ingot")
+                              .ingredient('e', "botania:elementium_ingot")
+                              .ingredient('a', "eternal_starlight:aethersent_ingot")
+                              .ingredient('d', "#iceandfire:dragon_steels")
+                              .ingredient('n', "twilightforest:naga_scale")
+                              .ingredient('p', "eternal_starlight:tenacious_petal")
+                              .ingredient('b', "twilightforest:fiery_blood")
+                              .ingredient('t', "twilightforest:fiery_tears")
+                              .ingredient('s', "eternal_starlight:seeking_eye")
+                              .pattern("une", "bst", "apd")
+                              .build());
 
-        ev.registerRecipe(
-            new ShapedRecipeBuilder(AnvilcraftCore.id("eye_placegolder_2"), Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")))
-            .ingredient('c', "iceandfire:cyclops_eye")
-            .ingredient('t', "iceandfire:siren_tear")
-            .ingredient('h', "iceandfire:hydra_heart")
-            .ingredient('e', "cataclysm:essence_of_the_storm")
-            .ingredient('s', "iceandfire:sea_serpent_scales_blue")
-            .ingredient('l', "cataclysm:lacrima")
-            .pattern("ltl", "ecs", "lhl")
-            .build()
-        );
+        ev.registerRecipe(new ShapedRecipeBuilder(
+                              AnvilcraftCore.id("eye_placegolder_2"),
+                              Util.stackFromRegistry(
+                                  ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")
+                              )
+        )
+                              .ingredient('c', "iceandfire:cyclops_eye")
+                              .ingredient('t', "iceandfire:siren_tear")
+                              .ingredient('h', "iceandfire:hydra_heart")
+                              .ingredient('e', "cataclysm:essence_of_the_storm")
+                              .ingredient('s', "iceandfire:sea_serpent_scales_blue")
+                              .ingredient('l', "cataclysm:lacrima")
+                              .pattern("ltl", "ecs", "lhl")
+                              .build());
 
-        ev.registerRecipe(
-            new ShapedRecipeBuilder(AnvilcraftCore.id("eye_placegolder_3"), Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")))
-            .ingredient('e', "butchery:eye")
-            .ingredient('t', "sandworm_mod:sandworm_tooth")
-            .pattern("ttt", "tet", "ttt")
-            .build()
-        );
+        ev.registerRecipe(new ShapedRecipeBuilder(
+                              AnvilcraftCore.id("eye_placegolder_3"),
+                              Util.stackFromRegistry(
+                                  ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")
+                              )
+        )
+                              .ingredient('e', "butchery:eye")
+                              .ingredient('t', "sandworm_mod:sandworm_tooth")
+                              .pattern("ttt", "tet", "ttt")
+                              .build());
 
         ev.mapRecipeID(
             ResourceLocation.fromNamespaceAndPath("cataclysm", "abyssal_sacrifice"),
@@ -157,6 +166,7 @@ public class ModpackRecipes {
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
+        dysonCubeProjectRecipes(ev);
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
@@ -451,5 +461,66 @@ public class ModpackRecipes {
 
         // new recipe added in JSON
         ev.removeRecipesMatching(foreignRecipePredicate("laserio:logic_chip"));
+    }
+
+    private static void dysonCubeProjectRecipes(RecipesEvent ev) {
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("dysoncubeproject", "beam"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("dysoncubeproject_beam"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("hdh", "hdh", "hdh")
+                   .ingredient('h', "mekanism:hdpe_sheet")
+                   .ingredient('d', "#c:ingots/duratium")
+                   .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("dysoncubeproject", "solar_sail"),
+            r -> {
+                var res = r.value().getResultItem(RegistryAccess.EMPTY);
+                res.setCount(4);
+                return new ShapedRecipeBuilder(
+                           AnvilcraftCore.id("dysoncubeproject_solar_sail"),
+                           res
+                )
+                    .pattern("sfs", "fSf", "sfs")
+                    .ingredient('s', "pneumaticcraft:solar_cell")
+                    .ingredient('f', "oritech:fluxite")
+                    .ingredient('S', "mekanism:hdpe_stick")
+                    .build();
+            }
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("dysoncubeproject", "ray_receiver_controller"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("dysoncubeproject_ray_receiver_controller"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("sss", "obo", "ici")
+                   .ingredient('s', "dysoncubeproject:solar_sail")
+                   .ingredient('o', "#c:ingots/osmium")
+                   .ingredient('b', "dysoncubeproject:beam")
+                   .ingredient('i', net.minecraft.world.item.Items.IRON_BLOCK)
+                   .ingredient('c', "modern_industrialization:turbo_machine_hull")
+                   .build()
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("dysoncubeproject", "em_railejector_controller"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("dysoncubeproject_em_railejector_controller"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("drb", "rcb", "sss")
+                   .ingredient('s', net.minecraft.world.item.Items.STONE_SLAB)
+                   .ingredient('r', "#c:ingots/osmium")
+                   .ingredient('b', "dysoncubeproject:beam")
+                   .ingredient('d', net.minecraft.world.item.Items.DIAMOND)
+                   .ingredient('c', "modern_industrialization:turbo_machine_hull")
+                   .build()
+        );
     }
 }
