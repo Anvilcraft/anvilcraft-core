@@ -156,6 +156,7 @@ public class ModpackRecipes {
 
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
+        laserioRecipes(ev);
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
@@ -430,5 +431,25 @@ public class ModpackRecipes {
                 mapper
             );
         }
+    }
+
+    private static void laserioRecipes(RecipesEvent ev) {
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("laserio", "logic_chip_raw"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("laserio_logic_chip_raw"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("crc", "bfb", "crc")
+                   .ingredient('c', "justdirethings:polymorphic_catalyst")
+                   .ingredient('r', net.minecraft.world.item.Items.REDSTONE_BLOCK)
+                   .ingredient('b', "justdirethings:blazegold_ingot")
+                   .ingredient('f', "justdirethings:ferricore_block")
+                   .build()
+        );
+
+        // new recipe added in JSON
+        ev.removeRecipesMatching(foreignRecipePredicate("laserio:logic_chip"));
     }
 }

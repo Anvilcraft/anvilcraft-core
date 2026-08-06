@@ -1,0 +1,18 @@
+{
+    "type": "ae2:transform",
+    "circumstance": {
+        "type": "fluid",
+        "tag": "anvilcraft:laserio_logic_chip_fluid"
+    },
+    "ingredients": [
+        {
+            "item": "laserio:logic_chip_raw"
+        },
+        {
+            "item": "minecraft:redstone"
+        }
+    ],
+    "result": {
+        "id": "laserio:logic_chip"
+    }
+}
