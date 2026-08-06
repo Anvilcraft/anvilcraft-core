@@ -1,0 +1,21 @@
+{
+  "type": "oritech:atomic_forge",
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "advanced_ae:quantum_alloy"
+    },
+    {
+      "item": "oritech:silicon_wafer"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "advanced_ae:quantum_processor"
+    }
+  ],
+  "time": 20
+}

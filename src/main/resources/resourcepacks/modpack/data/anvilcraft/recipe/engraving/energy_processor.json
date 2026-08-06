@@ -1,0 +1,21 @@
+{
+  "type": "oritech:atomic_forge",
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "appflux:charged_redstone"
+    },
+    {
+      "item": "oritech:silicon_wafer"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "appflux:energy_processor"
+    }
+  ],
+  "time": 20
+}

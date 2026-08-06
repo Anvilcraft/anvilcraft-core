@@ -1,0 +1,21 @@
+{
+  "type": "oritech:atomic_forge",
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "extendedterminal:charged_ender_pearl"
+    },
+    {
+      "item": "oritech:silicon_wafer"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "extendedterminal:compat_processor"
+    }
+  ],
+  "time": 20
+}

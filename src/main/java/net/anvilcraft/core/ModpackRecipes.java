@@ -1,5 +1,7 @@
 package net.anvilcraft.core;
 
+import java.util.function.Predicate;
+
 import net.anvilcraft.anvillib.Util;
 import net.anvilcraft.anvillib.event.Bus;
 import net.anvilcraft.anvillib.recipe.RecipesEvent;
@@ -10,6 +12,9 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.crafting.Recipe;
+import net.minecraft.world.item.crafting.RecipeHolder;
 
 public class ModpackRecipes {
 
@@ -78,6 +83,28 @@ public class ModpackRecipes {
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("cataclysm", "abyssal_sacrifice2"));
 
+        ev.removeRecipesMatching(foreignRecipePredicate("ae2:logic_processor"));
+        ev.removeRecipesMatching(foreignRecipePredicate("ae2:calculation_processor"));
+        ev.removeRecipesMatching(foreignRecipePredicate("ae2:engineering_processor"));
+        ev.removeRecipesMatching(foreignRecipePredicate("extendedterminal:compat_processor"));
+        ev.removeRecipesMatching(foreignRecipePredicate("extendedae:concurrent_processor"));
+        ev.removeRecipesMatching(foreignRecipePredicate("appflux:energy_processor"));
+        ev.removeRecipesMatching(foreignRecipePredicate("appgen:origination_processor"));
+        ev.removeRecipesMatching(foreignRecipePredicate("advanced_ae:quantum_processor"));
+
+    }
+
+    private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
+        ItemStack stack = Util.stackFromRegistry(ResourceLocation.parse(itemId));
+        return r -> !r.id().getNamespace().equals("anvilcraft") && getRecipeOutput(r.value()) instanceof ItemStack s ? ItemStack.isSameItem(stack, s) : false;
+    }
+
+    private static ItemStack getRecipeOutput(Recipe<?> recipe) {
+        try {
+            return recipe.getResultItem(RegistryAccess.EMPTY);
+        } catch (Exception e) {
+            return null;
+        }
     }
     
 }
