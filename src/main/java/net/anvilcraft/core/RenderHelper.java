@@ -9,8 +9,10 @@ import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.Tesselator;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.Mth;
 import org.joml.Matrix4f;
 import org.joml.Vector3f;
+import org.lwjgl.opengl.GL30C;
 
 public class RenderHelper {
     public static final ResourceLocation LOGO = AnvilcraftCore.id("textures/gui/title/splash.png");
@@ -35,13 +37,13 @@ public class RenderHelper {
             BufferUploader.drawWithShader(buf.buildOrThrow());
 
             if (AlecManager.HAS_ALEC) {
-                float offset_x = (float) Math.sin(shaderTime / 25.);
-                float offset_y = (float) Math.cos(shaderTime / 25.);
+                float offset_x = (float) Math.sin(shaderTime / 35.);
+                float offset_y = (float) Math.cos(shaderTime / 35.);
 
                 var mtx = new Matrix4f()
-                              .perspective(45.f, 1.f, 0.1f, 100.f)
-                              .translate(offset_x, offset_y, -5.f)
-                              .rotation(shaderTime * 4.f, new Vector3f(0f, -1f, 0f));
+                              .perspective(Mth.PI / 4f, 1f, 1.f, 100.f)
+                              .translate(offset_x, offset_y, -5f)
+                              .rotate(shaderTime * .025f, new Vector3f(0f, -1f, 0f));
 
                 // clang-format off
                 mtx.mul(new Matrix4f(
@@ -93,7 +95,9 @@ public class RenderHelper {
 
                 GlStateManager._enableDepthTest();
                 GlStateManager._disableCull();
+                GL30C.glClear(GL30C.GL_DEPTH_BUFFER_BIT);
                 BufferUploader.drawWithShader(buf.buildOrThrow());
+                GL30C.glClear(GL30C.GL_DEPTH_BUFFER_BIT);
                 GlStateManager._disableDepthTest();
                 GlStateManager._enableCull();
             }
