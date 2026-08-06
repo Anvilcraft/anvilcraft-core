@@ -1,7 +1,6 @@
 package net.anvilcraft.core;
 
 import java.util.function.Predicate;
-
 import net.anvilcraft.anvillib.Util;
 import net.anvilcraft.anvillib.event.Bus;
 import net.anvilcraft.anvillib.recipe.RecipesEvent;
@@ -17,7 +16,6 @@ import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.crafting.RecipeHolder;
 
 public class ModpackRecipes {
-
     public static void init() {
         Bus.MAIN.register(RecipesEvent.class, ModpackRecipes::onRecipeReload);
     }
@@ -27,58 +25,75 @@ public class ModpackRecipes {
 
         ev.removeRecipesMatching((r) -> r.id().getNamespace().equals("projecte"));
 
-        TagKey<Item> resin = TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", "resin"));
+        TagKey<Item> resin =
+            TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", "resin"));
+        ev.registerRecipe(new ShapelessRecipeBuilder(
+                              AnvilcraftCore.id("resin_fragment"),
+                              Items.RESIN_FRAGMENT.get().getDefaultInstance()
+        )
+                              .repeat(9, srb -> srb.ingredient(resin))
+                              .build());
+
+        ev.registerRecipe(new ShapedRecipeBuilder(
+                              AnvilcraftCore.id("realms_eye"),
+                              Util.stackFromRegistry(
+                                  ResourceLocation.fromNamespaceAndPath("endrem", "realms_eye")
+                              )
+        )
+                              .ingredient('e', "minecraft:ender_eye")
+                              .ingredient('b', Items.BLAZING_FRAGMENT.get())
+                              .ingredient('d', Items.SCULK_FRAGMENT.get())
+                              .ingredient('p', Items.PRISMARINE_FRAGMENT.get())
+                              .ingredient('s', Items.SUN_FRAGMENT.get())
+                              .ingredient('o', Items.OMINOUS_FRAGMENT.get())
+                              .ingredient('a', Items.ANCIENT_FRAGMENT.get())
+                              .ingredient('r', Items.RESIN_FRAGMENT.get())
+                              .ingredient('n', Items.NETHER_STAR_FRAGMENT.get())
+                              .pattern("bdp", "oes", "nra")
+                              .build());
+
         ev.registerRecipe(
-            new ShapelessRecipeBuilder(AnvilcraftCore.id("resin_fragment"), Items.RESIN_FRAGMENT.get().getDefaultInstance())
-            .repeat(9, srb -> srb.ingredient(resin))
-            .build()
+            new ShapedRecipeBuilder(
+                AnvilcraftCore.id("debug_eye"),
+                Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("endrem", "debug_eye"))
+            )
+                .ingredient('e', "minecraft:ender_eye")
+                .ingredient('s', "places:structure_shard")
+                .ingredient('d', "places:debug_item")
+                .pattern("sds", "ded", "sds")
+                .build()
         );
 
         ev.registerRecipe(
-            new ShapedRecipeBuilder(AnvilcraftCore.id("realms_eye"), Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("endrem", "realms_eye")))
-            .ingredient('e', "minecraft:ender_eye")
-            .ingredient('b', Items.BLAZING_FRAGMENT.get())
-            .ingredient('d', Items.SCULK_FRAGMENT.get())
-            .ingredient('p', Items.PRISMARINE_FRAGMENT.get())
-            .ingredient('s', Items.SUN_FRAGMENT.get())
-            .ingredient('o', Items.OMINOUS_FRAGMENT.get())
-            .ingredient('a', Items.ANCIENT_FRAGMENT.get())
-            .ingredient('r', Items.RESIN_FRAGMENT.get())
-            .ingredient('n', Items.NETHER_STAR_FRAGMENT.get())
-            .pattern("bdp", "oes", "nra")
-            .build()
-        );
-
-        ev.registerRecipe(
-            new ShapedRecipeBuilder(AnvilcraftCore.id("debug_eye"), Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("endrem", "debug_eye")))
-            .ingredient('e', "minecraft:ender_eye")
-            .ingredient('s', "places:structure_shard")
-            .ingredient('d', "places:debug_item")
-            .pattern("sds", "ded", "sds")
-            .build()
-        );
-
-        ev.registerRecipe(
-            new ShapedRecipeBuilder(AnvilcraftCore.id("multiverse_eye"), Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("endrem", "multiverse_eye")))
-            .ingredient('e', "minecraft:ender_eye")
-            .ingredient('f', "beyonddimensions:shattered_space_time_crystallization")
-            .pattern("fff", "fef", "fff")
-            .build()
+            new ShapedRecipeBuilder(
+                AnvilcraftCore.id("multiverse_eye"),
+                Util.stackFromRegistry(
+                    ResourceLocation.fromNamespaceAndPath("endrem", "multiverse_eye")
+                )
+            )
+                .ingredient('e', "minecraft:ender_eye")
+                .ingredient('f', "beyonddimensions:shattered_space_time_crystallization")
+                .pattern("fff", "fef", "fff")
+                .build()
         );
 
         ev.mapRecipeID(
-            ResourceLocation.fromNamespaceAndPath("cataclysm", "abyssal_sacrifice"), 
-            r -> new ShapelessRecipeBuilder(AnvilcraftCore.id("abyssal_sacrifice"), r.value().getResultItem(RegistryAccess.EMPTY))
-                .ingredient("#anvilcraft:hearts")
-                .ingredient("cataclysm:ancient_metal_ingot")
-                .ingredient("cataclysm:black_steel_ingot")
-                .ingredient("cataclysm:witherite_ingot")
-                .ingredient("cataclysm:ignitium_ingot")
-                .ingredient("cataclysm:cursium_ingot")
-                .ingredient("undergarden:forgotten_ingot")
-                .ingredient("psi:psimetal")
-                .ingredient("cataclysm:monstrous_horn")
-                .build()
+            ResourceLocation.fromNamespaceAndPath("cataclysm", "abyssal_sacrifice"),
+            r
+            -> new ShapelessRecipeBuilder(
+                   AnvilcraftCore.id("abyssal_sacrifice"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .ingredient("#anvilcraft:hearts")
+                   .ingredient("cataclysm:ancient_metal_ingot")
+                   .ingredient("cataclysm:black_steel_ingot")
+                   .ingredient("cataclysm:witherite_ingot")
+                   .ingredient("cataclysm:ignitium_ingot")
+                   .ingredient("cataclysm:cursium_ingot")
+                   .ingredient("undergarden:forgotten_ingot")
+                   .ingredient("psi:psimetal")
+                   .ingredient("cataclysm:monstrous_horn")
+                   .build()
         );
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("cataclysm", "abyssal_sacrifice2"));
@@ -97,22 +112,24 @@ public class ModpackRecipes {
         ev.removeRecipesMatching(foreignRecipePredicate("electrodynamics:circuitelite"));
         ev.removeRecipesMatching(foreignRecipePredicate("electrodynamics:circuitultimate"));
 
-        ev.removeRecipesMatching(foreignRecipePredicate("beyonddimensions:unstable_space_time_fragment"));
+        ev.removeRecipesMatching(
+            foreignRecipePredicate("beyonddimensions:unstable_space_time_fragment")
+        );
         ev.removeRecipesMatching(foreignRecipePredicate("beyonddimensions:net_creater"));
-
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
         ItemStack stack = Util.stackFromRegistry(ResourceLocation.parse(itemId));
-        return r -> !r.id().getNamespace().equals("anvilcraft") && getRecipeOutput(r.value()) instanceof ItemStack s ? ItemStack.isSameItem(stack, s) : false;
+        return r
+            -> !r.id().getNamespace().equals("anvilcraft")
+                       && getRecipeOutput(r.value()) instanceof ItemStack s
+                   ? ItemStack.isSameItem(stack, s)
+                   : false;
     }
 
     private static ItemStack getRecipeOutput(Recipe<?> recipe) {
         try {
             return recipe.getResultItem(RegistryAccess.EMPTY);
-        } catch (Exception e) {
-            return null;
-        }
+        } catch (Exception e) { return null; }
     }
-    
 }

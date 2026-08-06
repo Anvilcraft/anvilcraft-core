@@ -32,18 +32,22 @@ public class AnvilcraftCore {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
         DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
 
-    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> EXAMPLE_TAB = CREATIVE_MODE_TABS.register("example_tab", () -> CreativeModeTab.builder()
-            .title(Component.translatable("itemGroup.anvilcraft"))
-            .withTabsBefore(CreativeModeTabs.COMBAT)
-            .icon(() -> Blocks.ANVIL.asItem().getDefaultInstance())
-            .displayItems((parameters, output) -> {
-                Items.addToCreativeTab(output);
-            }).build());
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> EXAMPLE_TAB =
+        CREATIVE_MODE_TABS.register(
+            "example_tab",
+            ()
+                -> CreativeModeTab.builder()
+                       .title(Component.translatable("itemGroup.anvilcraft"))
+                       .withTabsBefore(CreativeModeTabs.COMBAT)
+                       .icon(() -> Blocks.ANVIL.asItem().getDefaultInstance())
+                       .displayItems((parameters, output) -> { Items.addToCreativeTab(output); })
+                       .build()
+        );
 
     public AnvilcraftCore(IEventBus modEventBus, ModContainer modContainer) {
         modEventBus.addListener(this::commonSetup);
         Items.init();
-        
+
         BLOCKS.register(modEventBus);
         ITEMS.register(modEventBus);
         CREATIVE_MODE_TABS.register(modEventBus);

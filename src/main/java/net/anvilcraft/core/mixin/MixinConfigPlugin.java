@@ -2,19 +2,14 @@ package net.anvilcraft.core.mixin;
 
 import java.util.List;
 import java.util.Set;
-
+import net.neoforged.fml.loading.LoadingModList;
 import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 
-import net.neoforged.fml.loading.LoadingModList;
-
 public class MixinConfigPlugin implements IMixinConfigPlugin {
-
     @Override
-    public void onLoad(String mixinPackage) {
-        
-    }
+    public void onLoad(String mixinPackage) {}
 
     @Override
     public String getRefMapperConfig() {
@@ -27,11 +22,14 @@ public class MixinConfigPlugin implements IMixinConfigPlugin {
         if ("net.anvilcraft.core.mixin.MixinEndoflameBlockEntity".equals(mixinClassName)) {
             return list.getModFileById("botania") != null && list.getModFileById("embers") != null;
         } else if ("net.anvilcraft.core.mixin.MixinMoLangExtensionsKt".equals(mixinClassName)
-            || "net.anvilcraft.core.mixin.MixinCobblemonStructures".equals(mixinClassName)) {
+                   || "net.anvilcraft.core.mixin.MixinCobblemonStructures".equals(
+                       mixinClassName
+                   )) {
             return list.getModFileById("cobblemon") != null;
         } else if ("net.anvilcraft.core.mixin.MixinMagicData".equals(mixinClassName)
-            || "net.anvilcraft.core.mixin.MixinMagicManager".equals(mixinClassName)) {
-            return list.getModFileById("botania") != null && list.getModFileById("irons_spellbooks") != null;
+                   || "net.anvilcraft.core.mixin.MixinMagicManager".equals(mixinClassName)) {
+            return list.getModFileById("botania") != null
+         && list.getModFileById("irons_spellbooks") != null;
         } else if ("net.anvilcraft.core.mixin.MixinItemNameIngredient".equals(mixinClassName)) {
             return list.getModFileById("mantle") != null;
         } else if ("net.anvilcraft.core.mixin.MixinActuallyVillages".equals(mixinClassName)) {
@@ -45,9 +43,7 @@ public class MixinConfigPlugin implements IMixinConfigPlugin {
     }
 
     @Override
-    public void acceptTargets(Set<String> myTargets, Set<String> otherTargets) {
-        
-    }
+    public void acceptTargets(Set<String> myTargets, Set<String> otherTargets) {}
 
     @Override
     public List<String> getMixins() {
@@ -55,13 +51,20 @@ public class MixinConfigPlugin implements IMixinConfigPlugin {
     }
 
     @Override
-    public void preApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
-        
-    }
+    public void preApply(
+        String     targetClassName,
+        ClassNode  targetClass,
+        String     mixinClassName,
+        IMixinInfo mixinInfo
+    ) {}
 
     @Override
-    public void postApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
+    public void postApply(
+        String     targetClassName,
+        ClassNode  targetClass,
+        String     mixinClassName,
+        IMixinInfo mixinInfo
+    ) {
         System.out.println("ALEC: " + targetClassName + " " + mixinClassName);
     }
-    
 }

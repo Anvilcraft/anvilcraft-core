@@ -11,26 +11,25 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 
 public class Recipes {
-    
-    public static void init() {
-        Bus.MAIN.register(RecipesEvent.class, Recipes::onRecipeReload);
-    }
+    public static void init() { Bus.MAIN.register(RecipesEvent.class, Recipes::onRecipeReload); }
 
     private static void onRecipeReload(RecipesEvent ev) {
-        
-        TagKey<Item> netherStarFragment = TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("anvilcraft", "fragments/nether_star"));
-        ev.registerRecipe(
-            new ShapelessRecipeBuilder(AnvilcraftCore.id("star_from_fragments"), Items.NETHER_STAR.getDefaultInstance())
-            .repeat(9, srb -> srb.ingredient(netherStarFragment))
-            .build()
+        TagKey<Item> netherStarFragment = TagKey.create(
+            Registries.ITEM,
+            ResourceLocation.fromNamespaceAndPath("anvilcraft", "fragments/nether_star")
         );
+        ev.registerRecipe(new ShapelessRecipeBuilder(
+                              AnvilcraftCore.id("star_from_fragments"),
+                              Items.NETHER_STAR.getDefaultInstance()
+        )
+                              .repeat(9, srb -> srb.ingredient(netherStarFragment))
+                              .build());
 
-        ev.registerRecipe(
-            new ShapelessRecipeBuilder(AnvilcraftCore.id("fragments_from_star"), new ItemStack(net.anvilcraft.core.Items.NETHER_STAR_FRAGMENT.get(), 9))
-            .ingredient(Items.NETHER_STAR)
-            .build()
-        );
-
+        ev.registerRecipe(new ShapelessRecipeBuilder(
+                              AnvilcraftCore.id("fragments_from_star"),
+                              new ItemStack(net.anvilcraft.core.Items.NETHER_STAR_FRAGMENT.get(), 9)
+        )
+                              .ingredient(Items.NETHER_STAR)
+                              .build());
     }
-
 }

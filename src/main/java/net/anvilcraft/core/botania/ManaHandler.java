@@ -1,17 +1,14 @@
 package net.anvilcraft.core.botania;
 
-import org.apache.commons.lang3.tuple.Pair;
-
 import com.google.common.collect.Iterables;
-
 import net.anvilcraft.core.Config;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import org.apache.commons.lang3.tuple.Pair;
 import vazkii.botania.api.mana.ManaItem;
 import vazkii.botania.api.mana.ManaItemHandler;
 
 public class ManaHandler {
-
     public static enum Operation {
         GET,
         ADD,
@@ -23,27 +20,25 @@ public class ManaHandler {
 
     public static Pair<Integer, Integer> interact(Player player, int value, Operation operation) {
         Iterable<ItemStack> stacks = Iterables.concat(
-            ManaItemHandler.instance().getManaItems(player), 
+            ManaItemHandler.instance().getManaItems(player),
             ManaItemHandler.instance().getManaAccesories(player)
         );
-        int total = 0;
-        int max = 0;
+        int total     = 0;
+        int max       = 0;
         int remainder = value;
 
         for (ItemStack stack : stacks) {
             ManaItem item = ManaItem.LOOKUP.find(stack);
             switch (operation) {
                 case ADD: {
-                    int free = item.getMaxMana() - item.getMana();
+                    int free  = item.getMaxMana() - item.getMana();
                     int toAdd = Math.max(remainder, free);
-                    if (toAdd > 0)
-                        item.addMana(toAdd);
+                    if (toAdd > 0) item.addMana(toAdd);
                     remainder -= toAdd;
                 } break;
                 case REMOVE: {
                     int toRemove = Math.min(remainder, item.getMana());
-                    if (toRemove > 0)
-                        item.addMana(-toRemove);
+                    if (toRemove > 0) item.addMana(-toRemove);
                     remainder -= toRemove;
                 } break;
                 case SET: {
@@ -63,7 +58,7 @@ public class ManaHandler {
                 } break;
             }
             total += item.getMana();
-            max += item.getMaxMana();
+            max   += item.getMaxMana();
         }
 
         return Pair.of(total, max);
@@ -76,6 +71,4 @@ public class ManaHandler {
     public static float convertToISS(int mana) {
         return ((float) mana) / Config.MANA_RATIO.get().floatValue();
     }
-    
 }
-

@@ -17,7 +17,5 @@ public class AnvilcraftCoreClient {
     }
 
     @SubscribeEvent
-    static void onClientSetup(FMLClientSetupEvent event) {
-        
-    }
+    static void onClientSetup(FMLClientSetupEvent event) {}
 }

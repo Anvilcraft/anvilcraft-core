@@ -4,7 +4,6 @@ import com.mojang.blaze3d.platform.GlUtil;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import java.io.IOException;
 import java.util.Random;
-
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.ShaderInstance;
 
@@ -20,7 +19,7 @@ public class AnvilcraftCoreShaders {
         AnvilcraftCore.LOGGER.info("Registering Shaders");
 
         try {
-            int n = new Random().nextInt(4) + 1;
+            int n  = new Random().nextInt(4) + 1;
             SPLASH = new ShaderInstance(
                 Minecraft.getInstance().getResourceManager(),
                 AnvilcraftCore.id("splash" + n),

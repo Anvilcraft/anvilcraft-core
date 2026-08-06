@@ -1,26 +1,23 @@
 package net.anvilcraft.core.mixin;
 
+import com.rekindled.embers.api.power.IEmberPacketReceiver;
+import com.rekindled.embers.api.tile.IEmberInputHint;
+import com.rekindled.embers.entity.EmberPacketEntity;
+import net.anvilcraft.core.Config;
+import net.minecraft.world.item.ItemStack;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-
-import com.rekindled.embers.api.power.IEmberPacketReceiver;
-import com.rekindled.embers.api.tile.IEmberInputHint;
-import com.rekindled.embers.entity.EmberPacketEntity;
-
-import net.anvilcraft.core.Config;
-import net.minecraft.world.item.ItemStack;
 import vazkii.botania.common.block.block_entity.flower.generating.EndoflameBlockEntity;
 
 @Mixin(EndoflameBlockEntity.class)
 public class MixinEndoflameBlockEntity implements IEmberPacketReceiver, IEmberInputHint {
-
     @Shadow
     private int burnTime;
     @Shadow
-	private int cooldownTime;
+    private int cooldownTime;
 
     @Override
     public boolean hasRoomFor(double amount) {
@@ -29,11 +26,9 @@ public class MixinEndoflameBlockEntity implements IEmberPacketReceiver, IEmberIn
 
     @Override
     public boolean onReceive(EmberPacketEntity packet) {
-        if (!Config.EMBER_POWERED_ENDOFLAME.get()) {
-            return false;
-        }
+        if (!Config.EMBER_POWERED_ENDOFLAME.get()) { return false; }
         double amount = packet.value;
-        burnTime += (int) (amount * Config.EMBER_FUEL_TICKS.get());
+        burnTime     += (int) (amount * Config.EMBER_FUEL_TICKS.get());
         return true;
     }
 
@@ -44,9 +39,6 @@ public class MixinEndoflameBlockEntity implements IEmberPacketReceiver, IEmberIn
 
     @Inject(method = "getBurnTime", at = @At("RETURN"), cancellable = true)
     protected void accore$onGetBurnTime(ItemStack stack, CallbackInfoReturnable<Integer> cir) {
-        if (Config.DISABLE_ENDOFLAME_FUEL.get()) {
-            cir.setReturnValue(0);
-        }
+        if (Config.DISABLE_ENDOFLAME_FUEL.get()) { cir.setReturnValue(0); }
     }
-    
 }
