@@ -167,6 +167,7 @@ public class ModpackRecipes {
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
         dysonCubeProjectRecipes(ev);
+        rftoolsRecipes(ev);
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
@@ -520,6 +521,27 @@ public class ModpackRecipes {
                    .ingredient('b', "dysoncubeproject:beam")
                    .ingredient('d', net.minecraft.world.item.Items.DIAMOND)
                    .ingredient('c', "modern_industrialization:turbo_machine_hull")
+                   .build()
+        );
+    }
+
+    private static void rftoolsRecipes(RecipesEvent ev) {
+        ev.mapRecipes(new InputReplaceRecipeMapper()
+                          .replace("deepresonance:machine_frame", "rftoolsbase:machine_frame"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("deepresonance", "machine_frame"));
+
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("rftoolsbase", "machine_frame"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("rftoolsbase_machine_frame"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("sls", "grg", "sls")
+                   .ingredient('s', "#c:ingots/steel")
+                   .ingredient('l', net.minecraft.world.item.Items.LAPIS_LAZULI)
+                   .ingredient('g', net.minecraft.world.item.Items.GOLD_INGOT)
+                   .ingredient('r', net.minecraft.world.item.Items.REDSTONE_BLOCK)
                    .build()
         );
     }
