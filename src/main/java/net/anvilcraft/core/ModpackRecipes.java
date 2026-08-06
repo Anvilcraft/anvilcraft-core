@@ -192,6 +192,13 @@ public class ModpackRecipes {
         ev.removeRecipesMatching(foreignRecipePredicate("cyberspace:quantum_core"));
         ev.removeRecipesMatching(foreignRecipePredicate("cyberspace:synthetic_capsule"));
 
+        ev.removeRecipesMatching(foreignRecipePredicate("ad_astra:fuel_refinery"));
+        ev.removeRecipesMatching(foreignRecipePredicate("ad_astra:etrionic_blast_furnace"));
+        ev.removeRecipesMatching(foreignRecipePredicate("ad_astra:coal_generator"));
+        ev.removeRecipesMatching(foreignRecipePredicate("ad_astra:compressor"));
+        ev.removeRecipesMatching(foreignRecipePredicate("ad_astra:water_pump"));
+        ev.removeRecipesMatching(foreignRecipePredicate("ad_astra:energizer"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
