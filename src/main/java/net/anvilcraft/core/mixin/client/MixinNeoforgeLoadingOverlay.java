@@ -15,6 +15,7 @@ import java.lang.reflect.Method;
 import java.util.List;
 import java.util.Optional;
 import java.util.function.Consumer;
+import net.anvilcraft.core.ProgressBarRenderer;
 import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
@@ -27,6 +28,7 @@ import net.neoforged.fml.earlydisplay.DisplayWindow;
 import net.neoforged.fml.earlydisplay.EarlyFramebuffer;
 import net.neoforged.fml.earlydisplay.ElementShader;
 import net.neoforged.fml.earlydisplay.RenderElement;
+import net.neoforged.fml.earlydisplay.SimpleBufferBuilder;
 import net.neoforged.fml.earlydisplay.SimpleFont;
 import net.neoforged.fml.loading.progress.ProgressMeter;
 import net.neoforged.neoforge.client.loading.NeoForgeLoadingOverlay;
@@ -46,6 +48,7 @@ public class MixinNeoforgeLoadingOverlay extends LoadingOverlay {
     private static final Field  DISPLAY_WINDOW_ELEMENT_SHADER_FIELD;
     private static final Field  DISPLAY_WINDOW_ELEMENTS_FIELD;
     private static final Field  DISPLAY_WINDOW_FONT_FIELD;
+    private static final Field  DISPLAY_WINDOW_FRAMECOUNT_FIELD;
     private static final Method DISPLAY_WINDOW_PAINT_FRAMEBUFFER_METHOD;
     private static final Method EARLY_FRAMEBUFFER_ACTIVATE_METHOD;
     private static final Method EARLY_FRAMEBUFFER_DEACTIVATE_METHOD;
@@ -58,8 +61,9 @@ public class MixinNeoforgeLoadingOverlay extends LoadingOverlay {
             DISPLAY_WINDOW_FRAMEBUFFER_FIELD = DisplayWindow.class.getDeclaredField("framebuffer");
             DISPLAY_WINDOW_ELEMENT_SHADER_FIELD =
                 DisplayWindow.class.getDeclaredField("elementShader");
-            DISPLAY_WINDOW_ELEMENTS_FIELD = DisplayWindow.class.getDeclaredField("elements");
-            DISPLAY_WINDOW_FONT_FIELD     = DisplayWindow.class.getDeclaredField("font");
+            DISPLAY_WINDOW_ELEMENTS_FIELD   = DisplayWindow.class.getDeclaredField("elements");
+            DISPLAY_WINDOW_FONT_FIELD       = DisplayWindow.class.getDeclaredField("font");
+            DISPLAY_WINDOW_FRAMECOUNT_FIELD = DisplayWindow.class.getDeclaredField("framecount");
             DISPLAY_WINDOW_PAINT_FRAMEBUFFER_METHOD =
                 DisplayWindow.class.getDeclaredMethod("paintFramebuffer");
             EARLY_FRAMEBUFFER_ACTIVATE_METHOD =
@@ -71,6 +75,7 @@ public class MixinNeoforgeLoadingOverlay extends LoadingOverlay {
             DISPLAY_WINDOW_ELEMENT_SHADER_FIELD.setAccessible(true);
             DISPLAY_WINDOW_ELEMENTS_FIELD.setAccessible(true);
             DISPLAY_WINDOW_FONT_FIELD.setAccessible(true);
+            DISPLAY_WINDOW_FRAMECOUNT_FIELD.setAccessible(true);
             DISPLAY_WINDOW_PAINT_FRAMEBUFFER_METHOD.setAccessible(true);
             EARLY_FRAMEBUFFER_ACTIVATE_METHOD.setAccessible(true);
             EARLY_FRAMEBUFFER_DEACTIVATE_METHOD.setAccessible(true);
@@ -84,6 +89,8 @@ public class MixinNeoforgeLoadingOverlay extends LoadingOverlay {
     @Shadow
     @Final
     private DisplayWindow displayWindow;
+
+    private SimpleBufferBuilder progressBarBB;
 
     public MixinNeoforgeLoadingOverlay(
         Minecraft                     minecraft,
@@ -105,14 +112,14 @@ public class MixinNeoforgeLoadingOverlay extends LoadingOverlay {
         try {
             @SuppressWarnings({ "unchecked", "ALEC" })
             var elems = (List<RenderElement>) DISPLAY_WINDOW_ELEMENTS_FIELD.get(this.displayWindow);
-            var font  = (SimpleFont) DISPLAY_WINDOW_FONT_FIELD.get(this.displayWindow);
 
             // remove mojank logo
             elems.remove(0);
 
-            // use our progress bars
-            //elems.set(4, AnvilcraftStartupBarRenderer.progressBars(font));
+            // use our progress bars, remove default ones
+            elems.remove(4);
         } catch (Exception alec) { throw new RuntimeException(alec); }
+        this.progressBarBB = new SimpleBufferBuilder(1);
     }
 
     @Overwrite
@@ -162,7 +169,15 @@ public class MixinNeoforgeLoadingOverlay extends LoadingOverlay {
                 displayWindow.context().scaledWidth(),
                 displayWindow.context().scaledHeight()
             );
+
             DISPLAY_WINDOW_PAINT_FRAMEBUFFER_METHOD.invoke(displayWindow);
+            ProgressBarRenderer.drawProgressBars(
+                (SimpleFont) DISPLAY_WINDOW_FONT_FIELD.get(this.displayWindow),
+                this.progressBarBB,
+                displayWindow.context(),
+                DISPLAY_WINDOW_FRAMECOUNT_FIELD.getInt(this.displayWindow)
+            );
+
             elementShader.clear();
             EARLY_FRAMEBUFFER_DEACTIVATE_METHOD.invoke(framebuffer);
             GL30C.glBindVertexArray(currentVAO);
