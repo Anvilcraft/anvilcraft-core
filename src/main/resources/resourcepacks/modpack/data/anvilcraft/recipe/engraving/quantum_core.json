@@ -1,0 +1,21 @@
+{
+  "type": "oritech:atomic_forge",
+  "ingredients": [
+    {
+      "item": "advanced_ae:quantum_processor"
+    },
+    {
+      "item": "cyberspace:graphene_mesh"
+    },
+    {
+      "item": "cyberspace:synthetic_capsule"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "cyberspace:quantum_core"
+    }
+  ],
+  "time": 20
+}

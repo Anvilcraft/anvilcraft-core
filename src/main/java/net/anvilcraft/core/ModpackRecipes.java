@@ -189,6 +189,9 @@ public class ModpackRecipes {
             new InputReplaceRecipeMapper().replace("#c:ingots/nickel", "#c:ingots/osmium")
         );
 
+        ev.removeRecipesMatching(foreignRecipePredicate("cyberspace:quantum_core"));
+        ev.removeRecipesMatching(foreignRecipePredicate("cyberspace:synthetic_capsule"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);

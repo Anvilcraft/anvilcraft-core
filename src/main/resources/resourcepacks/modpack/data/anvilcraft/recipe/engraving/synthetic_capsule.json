@@ -1,0 +1,21 @@
+{
+  "type": "oritech:atomic_forge",
+  "ingredients": [
+    {
+      "item": "actuallyadditions:empowered_emeradic_crystal"
+    },
+    {
+      "item": "cyberspace:graphene_mesh"
+    },
+    {
+      "item": "cyberspace:graphene_mesh"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "cyberspace:synthetic_capsule"
+    }
+  ],
+  "time": 20
+}
