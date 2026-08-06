@@ -1,5 +1,6 @@
 package net.anvilcraft.core;
 
+import java.util.Arrays;
 import java.util.function.Predicate;
 import net.anvilcraft.anvillib.Util;
 import net.anvilcraft.anvillib.event.Bus;
@@ -285,6 +286,8 @@ public class ModpackRecipes {
         superFactoryManagerRecipes(ev);
         hostileNeuralNetworksRecipes(ev);
         mffsRecipes(ev);
+        stevesCartsRecipes(ev);
+        modernIndustrializationRecipes(ev);
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
@@ -757,11 +760,43 @@ public class ModpackRecipes {
         );
     }
 
-    public static void mffsRecipes(RecipesEvent ev) {
+    private static void mffsRecipes(RecipesEvent ev) {
         ev.mapRecipeID(
             ResourceLocation.fromNamespaceAndPath("mffs", "focus_matrix"),
             new InputReplaceRecipeMapper()
                 .replace("#c:gems/diamond", "mekanism:elite_control_circuit")
         );
+    }
+
+    private static void stevesCartsRecipes(RecipesEvent ev) {
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("stevescarts", "block/cart_assembler"),
+            r
+            -> new ShapedRecipeBuilder(
+                   AnvilcraftCore.id("stevescarts_cart_assembler"),
+                   r.value().getResultItem(RegistryAccess.EMPTY)
+            )
+                   .pattern("sls", "rCr", "scs")
+                   .ingredient('C', "rftoolsbase:machine_frame")
+                   .ingredient('s', "#c:ingots/steel")
+                   .ingredient('c', "modern_industrialization:analog_circuit")
+                   .ingredient('r', net.minecraft.world.item.Items.RAIL)
+                   .ingredient('l', "railcraft:advanced_item_loader")
+                   .build()
+        );
+    }
+
+    private static void modernIndustrializationRecipes(RecipesEvent ev) {
+        // TODO: add endgame recipes for these
+        var toRemove = new String[] { "upgrade/packer/quantum/sword",
+                                      "upgrade/packer/quantum/helmet",
+                                      "upgrade/packer/quantum/chesplate",
+                                      "upgrade/packer/quantum/leggings",
+                                      "upgrade/packer/quantum/boots" };
+        ev.removeRecipesMatching(r -> {
+            var id = r.id();
+            return id.getNamespace().equals("modern_industrialization")
+         && Arrays.stream(toRemove).anyMatch(it -> id.getPath().equals(it));
+        });
     }
 }
