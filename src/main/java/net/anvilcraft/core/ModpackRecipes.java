@@ -273,6 +273,8 @@ public class ModpackRecipes {
                 .build()
         );
 
+        ev.removeRecipesMatching(foreignRecipePredicate("undergarden:catalyst"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
