@@ -14,8 +14,13 @@
     "planet.anvilcraft.planet_alpha": "Classos Prime",
     "planet.anvilcraft.planet_osmior": "Osmior",
     "planet.anvilcraft.planet_quartzos": "Quartzos",
-    "item.endrem.alec_eye": "Eye of the mighty Alec",
+    "item.endrem.alec_eye": "Eye of the Mighty Alec",
     "item.endrem.realms_eye": "Eye of the Realms",
     "item.endrem.debug_eye": "Debug Eye",
-    "item.endrem.multiverse_eye": "Eye of the Multiverse"
+    "item.endrem.multiverse_eye": "Eye of the Multiverse",
+    "item.endrem.chronos_eye": "Eye of Chronos",
+    "item.endrem.forged_eye": "Forged Eye",
+    "item.endrem.mystical_eye": "Mystical Eye",
+    "item.endrem.olympian_eye": "Eye of the Olymp",
+    "item.endrem.sandworm_eye": "Sandworm Eye"
 }

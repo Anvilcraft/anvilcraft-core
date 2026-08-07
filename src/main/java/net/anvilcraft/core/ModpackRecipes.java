@@ -81,9 +81,9 @@ public class ModpackRecipes {
         );
 
         ev.registerRecipe(new ShapedRecipeBuilder(
-                              AnvilcraftCore.id("eye_placegolder_1"),
+                              AnvilcraftCore.id("mystical_eye"),
                               Util.stackFromRegistry(
-                                  ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")
+                                  ResourceLocation.fromNamespaceAndPath("endrem", "mystical_eye")
                               )
         )
                               .ingredient('u', "eternal_starlight:unrealium_ingot")
@@ -99,9 +99,9 @@ public class ModpackRecipes {
                               .build());
 
         ev.registerRecipe(new ShapedRecipeBuilder(
-                              AnvilcraftCore.id("eye_placegolder_2"),
+                              AnvilcraftCore.id("olympian_eye"),
                               Util.stackFromRegistry(
-                                  ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")
+                                  ResourceLocation.fromNamespaceAndPath("endrem", "olympian_eye")
                               )
         )
                               .ingredient('c', "iceandfire:cyclops_eye")
@@ -114,15 +114,17 @@ public class ModpackRecipes {
                               .build());
 
         ev.registerRecipe(new ShapedRecipeBuilder(
-                              AnvilcraftCore.id("eye_placegolder_3"),
+                              AnvilcraftCore.id("sandworm_eye"),
                               Util.stackFromRegistry(
-                                  ResourceLocation.fromNamespaceAndPath("antarchy", "vortex_eye")
+                                  ResourceLocation.fromNamespaceAndPath("endrem", "sandworm_eye")
                               )
         )
-                              .ingredient('e', "butchery:eye")
+                              .ingredient('e', "minecraft:ender_eye")
                               .ingredient('t', "sandworm_mod:sandworm_tooth")
                               .pattern("ttt", "tet", "ttt")
                               .build());
+
+        ev.mapRecipes(new InputReplaceRecipeMapper().replace("chronodawn:eye_of_chronos", "endrem:chronos_eye"));
 
         ev.mapRecipeID(
             ResourceLocation.fromNamespaceAndPath("cataclysm", "abyssal_sacrifice"),
@@ -790,7 +792,7 @@ public class ModpackRecipes {
         // TODO: add endgame recipes for these
         var toRemove = new String[] { "upgrade/packer/quantum/sword",
                                       "upgrade/packer/quantum/helmet",
-                                      "upgrade/packer/quantum/chesplate",
+                                      "upgrade/packer/quantum/chestplate",
                                       "upgrade/packer/quantum/leggings",
                                       "upgrade/packer/quantum/boots" };
         ev.removeRecipesMatching(r -> {

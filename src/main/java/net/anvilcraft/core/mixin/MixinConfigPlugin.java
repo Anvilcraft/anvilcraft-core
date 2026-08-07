@@ -38,6 +38,8 @@ public class MixinConfigPlugin implements IMixinConfigPlugin {
             return list.getModFileById("railcraft") != null;
         } else if ("net.anvilcraft.core.mixin.MixinVillages".equals(mixinClassName)) {
             return list.getModFileById("immersiveengineering") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinJsonEye".equals(mixinClassName)) {
+            return list.getModFileById("endrem") != null;
         }
         return true;
     }
@@ -64,7 +66,5 @@ public class MixinConfigPlugin implements IMixinConfigPlugin {
         ClassNode  targetClass,
         String     mixinClassName,
         IMixinInfo mixinInfo
-    ) {
-        System.out.println("ALEC: " + targetClassName + " " + mixinClassName);
-    }
+    ) {}
 }

@@ -24,6 +24,11 @@ public class ModpackEyes {
         eyes.add(new JsonEye("debug_eye", "common"));
         eyes.add(new JsonEye("realms_eye", "common"));
         eyes.add(new JsonEye("multiverse_eye", "common"));
+        eyes.add(new JsonEye("chronos_eye", "epic"));
+        eyes.add(new JsonEye("forged_eye", "common"));
+        eyes.add(new JsonEye("mystical_eye", "common"));
+        eyes.add(new JsonEye("olympian_eye", "common"));
+        eyes.add(new JsonEye("sandworm_eye", "common"));
     }
 
 }
