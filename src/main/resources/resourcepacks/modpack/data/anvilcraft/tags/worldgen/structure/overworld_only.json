@@ -2,6 +2,19 @@
   "values": [
     "minecraft:ancient_city",
     "places:backroomsentrance",
-    "#anvilcraft:dimdoors"
+    "#anvilcraft:dimdoors",
+    "fdbosses:chesed_arena",
+    "fdbosses:malkuth_arena",
+    "cataclysm:abandoned_spire",
+    "cataclysm:abandoned_temple",
+    "cataclysm:abandoned_village",
+    "cataclysm:amethyst_nest",
+    "cataclysm:ancient_factory",
+    "cataclysm:cursed_pyramid",
+    "cataclysm:desert_occupied_village",
+    "cataclysm:desert_site",
+    "cataclysm:desert_temple",
+    "cataclysm:frosted_prison",
+    "cataclysm:sunken_city"
   ]
 }
