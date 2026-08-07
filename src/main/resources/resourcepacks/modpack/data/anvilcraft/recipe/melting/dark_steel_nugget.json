@@ -1,0 +1,10 @@
+{
+  "type": "embers:melting",
+  "input": {
+    "item": "enderio:dark_steel_nugget"
+  },
+  "output": {
+    "amount": 10,
+    "fluid": "tfmg:molten_steel"
+  }
+}

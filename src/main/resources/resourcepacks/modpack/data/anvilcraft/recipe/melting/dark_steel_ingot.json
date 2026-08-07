@@ -1,0 +1,10 @@
+{
+  "type": "embers:melting",
+  "input": {
+    "item": "enderio:dark_steel_ingot"
+  },
+  "output": {
+    "amount": 90,
+    "fluid": "tfmg:molten_steel"
+  }
+}
