@@ -12,7 +12,8 @@
     "MixinCobblemonStructures",
     "MixinActuallyVillages",
     "MixinComponentWorkshop",
-    "MixinVillages"
+    "MixinVillages",
+    "MixinJsonEye"
   ],
   "client": [
     "client.AccessorLoadingOverlay",

@@ -36,3 +36,10 @@ type = "required"
 versionRange = "[1.3,)"
 ordering = "NONE"
 side = "BOTH"
+
+[[dependencies.anvilcraft]]
+modId="endrem"
+type="optional"
+versionRange="[0,)"
+ordering="BEFORE"
+side="BOTH"

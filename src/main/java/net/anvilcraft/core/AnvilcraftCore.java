@@ -56,7 +56,12 @@ public class AnvilcraftCore {
 
         modEventBus.addListener(this::addCreative);
 
-        modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        modContainer.registerConfig(ModConfig.Type.STARTUP, Config.STARTUP);
+        modContainer.registerConfig(ModConfig.Type.COMMON, Config.COMMON);
+
+        if (Config.MODPACK_MODE.get()) {
+            ModpackEyes.register();
+        }
 
         Bus.MAIN.register(AddModResourcepacksEvent.class, (event) -> {
             if (Config.MODPACK_MODE.get()) { event.add(MODID, "modpack"); }

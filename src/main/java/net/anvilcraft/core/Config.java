@@ -3,21 +3,22 @@ package net.anvilcraft.core;
 import net.neoforged.neoforge.common.ModConfigSpec;
 
 public class Config {
-    private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
+    private static final ModConfigSpec.Builder STARTUP_BUILDER = new ModConfigSpec.Builder();
+    private static final ModConfigSpec.Builder COMMON_BUILDER = new ModConfigSpec.Builder();
 
     public static final ModConfigSpec.BooleanValue MODPACK_MODE =
-        BUILDER.comment("Is this the Anvilcraft 5 modpack").define("modpackMode", false);
+        STARTUP_BUILDER.comment("Is this the Anvilcraft 5 modpack").define("modpackMode", false);
 
     public static final ModConfigSpec.BooleanValue EMBER_POWERED_ENDOFLAME =
-        BUILDER.comment("Should Embers be able to power an Endoflame")
+        COMMON_BUILDER.comment("Should Embers be able to power an Endoflame")
             .define("emberPoweredEndoflame", true);
 
     public static final ModConfigSpec.DoubleValue EMBER_FUEL_TICKS =
-        BUILDER.comment("How much ticks one Ember should be able to burn")
+        COMMON_BUILDER.comment("How much ticks one Ember should be able to burn")
             .defineInRange("emberFuelTicks", () -> 1.0, 0.0, Double.MAX_VALUE);
 
     public static final ModConfigSpec.BooleanValue DISABLE_ENDOFLAME_FUEL =
-        BUILDER
+        COMMON_BUILDER
             .comment(
                 "Should the Endoflame not be able to consume fuel (only use in combination with "
                 + "emberPoweredEndoflame)"
@@ -25,15 +26,16 @@ public class Config {
             .define("disableEndoflameFuel", false);
 
     public static final ModConfigSpec.BooleanValue USE_BOTANIA_MANA =
-        BUILDER.comment("Should Irons Spells and Spellbooks use Botania mana")
+        COMMON_BUILDER.comment("Should Irons Spells and Spellbooks use Botania mana")
             .define("useBotaniaMana", false);
 
     public static final ModConfigSpec.DoubleValue MANA_RATIO =
-        BUILDER
+        COMMON_BUILDER
             .comment(
                 "How much Botania mana should one Irons Spells and Spellbooks mana be equal to"
             )
             .defineInRange("manaRatio", () -> 1000.0, 0, Float.MAX_VALUE);
 
-    static final ModConfigSpec SPEC = BUILDER.build();
+    static final ModConfigSpec STARTUP = STARTUP_BUILDER.build();   
+    static final ModConfigSpec COMMON = COMMON_BUILDER.build();
 }
