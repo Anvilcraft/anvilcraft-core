@@ -675,6 +675,16 @@ public class ModpackRecipes {
                    .ingredient('r', net.minecraft.world.item.Items.REDSTONE_BLOCK)
                    .build()
         );
+
+        ev.mapRecipeID(
+                ResourceLocation.fromNamespaceAndPath("rftoolsutility", "matter_transmitter"),
+                new InputReplaceRecipeMapper().replace("#c:ender_pearls", "enderio:ender_crystal")
+        );
+
+        ev.mapRecipeID(
+                ResourceLocation.fromNamespaceAndPath("rftoolsutility", "matter_receiver"),
+                new InputReplaceRecipeMapper().replace("#c:ender_pearls", "enderio:ender_crystal")
+        );
     }
 
     private static void tempadRecipes(RecipesEvent ev) {
