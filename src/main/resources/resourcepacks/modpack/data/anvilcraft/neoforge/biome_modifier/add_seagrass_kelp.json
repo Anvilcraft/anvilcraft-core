@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#anvilcraft:magical",
+  "features": [
+    "minecraft:seagrass_normal",
+    "minecraft:kelp_cold"
+  ],
+  "step": "vegetal_decoration"
+}
