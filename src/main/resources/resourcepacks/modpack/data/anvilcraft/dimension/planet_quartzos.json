@@ -76,6 +76,18 @@
             "depth": [0.2, 0.9],
             "offset": 0.0
           }
+        },
+        {
+          "biome": "anvilcraft:quartzos_deep_veins",
+          "parameters": {
+            "temperature": [-1.0, 1.0],
+            "humidity": [-1.0, 1.0],
+            "continentalness": [-1.0, 1.0],
+            "erosion": [-1.0, 1.0],
+            "weirdness": [0.7, 1.0],
+            "depth": [0.2, 0.9],
+            "offset": 0.0
+          }
         }
       ]
     },

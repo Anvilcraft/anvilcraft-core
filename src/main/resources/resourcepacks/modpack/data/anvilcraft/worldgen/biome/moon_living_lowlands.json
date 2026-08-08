@@ -52,7 +52,9 @@
       "minecraft:ore_diamond",
       "minecraft:ore_diamond_large",
       "minecraft:ore_diamond_buried",
-      "anvilcraft:desh_ore_moon"
+      "anvilcraft:desh_ore_moon",
+      "anvilcraft:calorite_ore",
+      "anvilcraft:ostrum_ore"
     ],
     [
       "minecraft:glow_lichen"
