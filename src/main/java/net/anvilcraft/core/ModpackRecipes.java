@@ -283,6 +283,10 @@ public class ModpackRecipes {
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("mekanismgenerators", "generator/wind"));
 
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "foundry/alloy/steel"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "mixing/compat/create/steel"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "compat/enderio/alloy/steel"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
