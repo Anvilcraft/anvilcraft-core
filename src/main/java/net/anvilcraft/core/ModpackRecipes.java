@@ -278,6 +278,9 @@ public class ModpackRecipes {
 
         ev.removeRecipesMatching(foreignRecipePredicate("undergarden:catalyst"));
 
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "brass_ingot_crafted_with_ingots"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "bronze_ingot_crafted_with_ingots"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
