@@ -1,0 +1,11 @@
+{
+  "dimension": "anvilcraft:moon_living",
+  "parent": "anvilcraft:planet_living",
+  "gravity": 1.8,
+  "orbit": "anvilcraft:orbit_silva_arcana",
+  "oxygen": false,
+  "solar_power": 20,
+  "solar_system": "anvilcraft:beta_mystica",
+  "temperature": -80,
+  "zone": 1
+}
