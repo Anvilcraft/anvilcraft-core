@@ -281,6 +281,8 @@ public class ModpackRecipes {
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "brass_ingot_crafted_with_ingots"));
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "bronze_ingot_crafted_with_ingots"));
 
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("mekanismgenerators", "generator/wind"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
