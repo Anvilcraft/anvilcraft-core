@@ -13,8 +13,7 @@
     "MixinActuallyVillages",
     "MixinComponentWorkshop",
     "MixinVillages",
-    "MixinJsonEye",
-    "MixinAntNestBlockEntity"
+    "MixinJsonEye"
   ],
   "client": [
     "client.AccessorLoadingOverlay",
