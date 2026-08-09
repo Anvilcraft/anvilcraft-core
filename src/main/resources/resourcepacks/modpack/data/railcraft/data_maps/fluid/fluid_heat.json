@@ -1,0 +1,12 @@
+{
+    "values": {
+        "#c:creosote": { "heat_value_per_bucket": 4800 },
+        "#c:heavy_oil": { "heat_value_per_bucket": 7200 },
+        "#c:diesel": { "heat_value_per_bucket": 9600 },
+        "#c:biodiesel": { "heat_value_per_bucket": 9600 },
+        "#c:gasoline": { "heat_value_per_bucket": 9600 },
+        "#c:lpg": { "heat_value_per_bucket": 14400 },
+        "#c:naphtha": { "heat_value_per_bucket": 14400 },
+        "#c:kerosene": { "heat_value_per_bucket": 38400 }
+    }
+}
