@@ -1,0 +1,18 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "deepresonance"
+        }
+    ],
+    "type": "minecraft:smelting",
+    "ingredient": {
+        "tag": "deepresonance:resonant_ore"
+    },
+    "result": {
+        "id": "deepresonance:resonating_plate",
+        "count": 8
+    },
+    "experience": 0.4,
+    "cookingtime": 200
+}
