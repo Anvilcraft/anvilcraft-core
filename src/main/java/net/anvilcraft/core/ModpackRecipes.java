@@ -1,7 +1,11 @@
 package net.anvilcraft.core;
 
 import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Map.Entry;
 import java.util.function.Predicate;
+
 import net.anvilcraft.anvillib.Util;
 import net.anvilcraft.anvillib.event.Bus;
 import net.anvilcraft.anvillib.recipe.InputReplaceRecipeMapper;
@@ -287,6 +291,14 @@ public class ModpackRecipes {
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "mixing/compat/create/steel"));
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "compat/enderio/alloy/steel"));
 
+        ev.removeRecipesMatching(r -> {
+            if (!r.id().getNamespace().equals("oritech")) return false;
+            if (!r.id().getPath().contains("compat/")) return false;
+            return r.id().getPath().contains("duratium") || r.id().getPath().contains("duration");
+        });
+        
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "manual_rolling_machine"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
@@ -299,6 +311,7 @@ public class ModpackRecipes {
         mffsRecipes(ev);
         stevesCartsRecipes(ev);
         modernIndustrializationRecipes(ev);
+        addQuartzRecipes(ev);
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
@@ -819,5 +832,23 @@ public class ModpackRecipes {
             return id.getNamespace().equals("modern_industrialization")
          && Arrays.stream(toRemove).anyMatch(it -> id.getPath().equals(it));
         });
+    }
+
+    private static void addQuartzRecipes(RecipesEvent ev) {
+        Map<ResourceLocation, String> quartzes = new HashMap<>();
+        quartzes.put(ResourceLocation.withDefaultNamespace("quartz"), "smooth_quartz");
+        quartzes.put(ResourceLocation.fromNamespaceAndPath("actuallyadditions", "black_quartz"), "smooth_black_quartz_block");
+
+        for (Entry<ResourceLocation, String> entry : quartzes.entrySet()) {
+            ItemStack stack = Util.stackFromRegistry(entry.getKey());
+            stack.setCount(4);
+            ev.registerRecipe(new ShapelessRecipeBuilder(
+                    ResourceLocation.fromNamespaceAndPath("anvilcraft", entry.getKey().getPath()), 
+                    stack
+                )
+                .ingredient(entry.getKey().getNamespace() + ":" + entry.getValue())
+                .build()
+            );
+        }
     }
 }
