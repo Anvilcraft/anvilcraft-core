@@ -16,5 +16,22 @@
   "item.anvilcraft.ominous_fragment": "Ominous Fragment",
   "item.anvilcraft.ancient_fragment": "Ancient Fragment",
   "item.anvilcraft.resin_fragment": "Resin Fragment",
-  "item.anvilcraft.nether_star_fragment": "Nether Star Fragment"
+  "item.anvilcraft.nether_star_fragment": "Nether Star Fragment",
+  "fluid_type.anvilcraft.molten_manasteel": "Molten Manasteel",
+  "fluid_type.anvilcraft.molten_terrasteel": "Molten Terrasteel",
+  "fluid_type.anvilcraft.molten_elementium": "Molten Elementium",
+  "fluid_type.anvilcraft.molten_conductive_iron": "Molten Conductive Iron",
+  "fluid_type.anvilcraft.molten_energetic_alloy": "Molten Energetic Alloy",
+  "fluid_type.anvilcraft.molten_vibrant_alloy": "Molten Vibrant Alloy",
+  "fluid_type.anvilcraft.molten_redstone_alloy": "Molten Redstone Alloy",
+  "fluid_type.anvilcraft.molten_pulsating_iron": "Molten Pulsating Iron",
+  "fluid_type.anvilcraft.molten_dark_steel": "Molten Dark Steel",
+  "fluid_type.anvilcraft.molten_end_steel": "Molten End Steel",
+  "fluid_type.anvilcraft.molten_soularium": "Molten Soularium",
+  "fluid_type.anvilcraft.molten_crude_steel": "Molten Crude Steel",
+  "fluid_type.anvilcraft.molten_crystalline_alloy": "Molten Crystalline Alloy",
+  "fluid_type.anvilcraft.molten_melodic_alloy": "Molten Melodic Alloy",
+  "fluid_type.anvilcraft.molten_vivid_alloy": "Molten Vivid Alloy",
+  "fluid_type.anvilcraft.molten_stellar_alloy": "Molten Stellar Alloy",
+  "fluid_type.anvilcraft.molten_uru_alloy": "Molten Uru"
 }
