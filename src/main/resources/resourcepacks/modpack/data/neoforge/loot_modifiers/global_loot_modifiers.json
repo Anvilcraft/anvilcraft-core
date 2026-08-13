@@ -1,7 +1,8 @@
 {
   "entries": [
     "anvilcraft:wildfire",
-    "anvilcraft:sculk"
+    "anvilcraft:sculk",
+    "anvilcraft:leviathan"
   ],
   "replace": false
 }

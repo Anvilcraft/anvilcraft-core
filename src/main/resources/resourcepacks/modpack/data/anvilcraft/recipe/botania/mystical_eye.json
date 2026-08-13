@@ -1,0 +1,37 @@
+{
+  "type": "botania:terrestrial_agglomeration_plate",
+  "ingredients": [
+    {
+      "item": "eternal_starlight:seeking_eye"
+    },
+    {
+      "item": "eternal_starlight:unrealium_ingot"
+    },
+    {
+      "item": "eternal_starlight:aethersent_ingot"
+    },
+    {
+      "tag": "iceandfire:dragon_steels"
+    },
+    {
+      "item": "botania:gaia_ingot"
+    },
+    {
+      "item": "twilightforest:naga_scale"
+    },
+    {
+      "item": "eternal_starlight:tenacious_petal"
+    },
+    {
+      "item": "twilightforest:fiery_blood"
+    },
+    {
+      "item": "twilightforest:fiery_tears"
+    }
+  ],
+  "mana": 1000000,
+  "result": {
+    "count": 1,
+    "id": "endrem:mystical_eye"
+  }
+}

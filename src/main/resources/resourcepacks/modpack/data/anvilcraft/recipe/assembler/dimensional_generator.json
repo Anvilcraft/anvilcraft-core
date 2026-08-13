@@ -34,6 +34,10 @@
         {
             "item": "justdirethings:time_crystal",
             "amount": 16
+        },
+        {
+            "tag": "c:pellets/polonium",
+            "amount": 8
         }
     ],
     "fluid_inputs": [

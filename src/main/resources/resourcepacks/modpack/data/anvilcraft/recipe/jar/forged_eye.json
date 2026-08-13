@@ -3,17 +3,17 @@
   "input_fluids": [
     {
       "amount": 4000,
-      "fluid": "liquidsource:source"
-    },
-    {
-      "amount": 4000,
-      "fluid": "embers:molten_dawnstone"
+      "fluid": "anvilcraft:molten_uru_alloy"
     }
   ],
   "input_items": [
     {
-      "count": 4,
-      "item": "enderio:ender_crystal"
+      "count": 1,
+      "item": "spectrum:perturbed_eye"
+    },
+    {
+      "count": 16,
+      "item": "spectrum:bedrock_dust"
     }
   ],
   "output_items": [

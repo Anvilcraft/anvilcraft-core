@@ -2,7 +2,7 @@
   "type": "oritech:atomic_forge",
   "ingredients": [
     {
-      "item": "actuallyadditions:empowered_emeradic_crystal"
+      "item": "unusual_adventures:living_code_block"
     },
     {
       "item": "cyberspace:graphene_mesh"
@@ -13,7 +13,7 @@
   ],
   "results": [
     {
-      "count": 1,
+      "count": 16,
       "id": "cyberspace:synthetic_capsule"
     }
   ],

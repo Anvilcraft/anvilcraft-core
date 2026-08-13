@@ -85,24 +85,6 @@ public class ModpackRecipes {
         );
 
         ev.registerRecipe(new ShapedRecipeBuilder(
-                              AnvilcraftCore.id("mystical_eye"),
-                              Util.stackFromRegistry(
-                                  ResourceLocation.fromNamespaceAndPath("endrem", "mystical_eye")
-                              )
-        )
-                              .ingredient('u', "eternal_starlight:unrealium_ingot")
-                              .ingredient('e', "botania:elementium_ingot")
-                              .ingredient('a', "eternal_starlight:aethersent_ingot")
-                              .ingredient('d', "#iceandfire:dragon_steels")
-                              .ingredient('n', "twilightforest:naga_scale")
-                              .ingredient('p', "eternal_starlight:tenacious_petal")
-                              .ingredient('b', "twilightforest:fiery_blood")
-                              .ingredient('t', "twilightforest:fiery_tears")
-                              .ingredient('s', "eternal_starlight:seeking_eye")
-                              .pattern("une", "bst", "apd")
-                              .build());
-
-        ev.registerRecipe(new ShapedRecipeBuilder(
                               AnvilcraftCore.id("olympian_eye"),
                               Util.stackFromRegistry(
                                   ResourceLocation.fromNamespaceAndPath("endrem", "olympian_eye")
@@ -115,17 +97,6 @@ public class ModpackRecipes {
                               .ingredient('s', "iceandfire:sea_serpent_scales_blue")
                               .ingredient('l', "cataclysm:lacrima")
                               .pattern("ltl", "ecs", "lhl")
-                              .build());
-
-        ev.registerRecipe(new ShapedRecipeBuilder(
-                              AnvilcraftCore.id("sandworm_eye"),
-                              Util.stackFromRegistry(
-                                  ResourceLocation.fromNamespaceAndPath("endrem", "sandworm_eye")
-                              )
-        )
-                              .ingredient('e', "minecraft:ender_eye")
-                              .ingredient('t', "sandworm_mod:sandworm_tooth")
-                              .pattern("ttt", "tet", "ttt")
                               .build());
 
         ev.mapRecipes(new InputReplaceRecipeMapper().replace("chronodawn:eye_of_chronos", "endrem:chronos_eye"));
@@ -294,7 +265,7 @@ public class ModpackRecipes {
         ev.removeRecipesMatching(r -> {
             if (!r.id().getNamespace().equals("oritech")) return false;
             if (!r.id().getPath().contains("compat/")) return false;
-            return r.id().getPath().contains("duratium") || r.id().getPath().contains("duration");
+            return r.id().getPath().contains("duratium") || r.id().getPath().contains("duration") || r.id().getPath().contains("enderio_endergy");
         });
         
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "manual_rolling_machine"));

@@ -1,0 +1,26 @@
+{
+  "type": "ftbstuff:jar",
+  "input_fluids": [
+    {
+      "amount": 4000,
+      "tag": "c:experience"
+    }
+  ],
+  "input_items": [
+    {
+      "count": 1,
+      "item": "minecraft:ender_eye"
+    },
+    {
+      "count": 1,
+      "item": "sandworm_mod:sandworm_tooth"
+    }
+  ],
+  "output_items": [
+    {
+      "count": 1,
+      "id": "endrem:sandworm_eye"
+    }
+  ],
+  "temperature": "superheated"
+}

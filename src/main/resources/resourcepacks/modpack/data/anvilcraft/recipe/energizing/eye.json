@@ -6,7 +6,7 @@
       "item": "antarchy:lucid_eye"
     },
     {
-      "item": "cataclysm:abyssal_egg"
+      "item": "powah:crystal_nitro"
     },
     {
       "item": "fdbosses:fire_and_ice_core"
@@ -16,6 +16,9 @@
     },
     {
       "item": "the_bumblezone:royal_jelly_block"
+    },
+    {
+      "item": "cognition:primordial_assembly"
     }
   ],
   "result": {
