@@ -21,6 +21,8 @@ public class Items {
         AnvilcraftCore.ITEMS.registerSimpleItem("resin_fragment", new Item.Properties());
     public static final DeferredItem<Item> NETHER_STAR_FRAGMENT =
         AnvilcraftCore.ITEMS.registerSimpleItem("nether_star_fragment", new Item.Properties());
+    public static final DeferredItem<Item> ALEC_ESSENCE =
+        AnvilcraftCore.ITEMS.registerSimpleItem("alec_essence", new Item.Properties());
 
     public static void init() {}
 
@@ -33,5 +35,6 @@ public class Items {
         output.accept(ANCIENT_FRAGMENT);
         output.accept(RESIN_FRAGMENT);
         output.accept(NETHER_STAR_FRAGMENT);
+        output.accept(ALEC_ESSENCE);
     }
 }

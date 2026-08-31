@@ -13,7 +13,8 @@
     "MixinActuallyVillages",
     "MixinComponentWorkshop",
     "MixinVillages",
-    "MixinJsonEye"
+    "MixinJsonEye",
+    "MixinJigsawStructure"
   ],
   "client": [
     "client.AccessorLoadingOverlay",
