@@ -270,6 +270,23 @@ public class ModpackRecipes {
         
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "manual_rolling_machine"));
 
+        ev.registerRecipe(new ShapedRecipeBuilder(
+            ResourceLocation.fromNamespaceAndPath("anvilcraft", "iron_band"), 
+            Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("projecte", "iron_band"))
+        )
+        .pattern(" S ", "S S", " S ")
+        .ingredient('S', "#anvilcraft:better_steel")
+        .build());
+
+        ev.registerRecipe(new ShapedRecipeBuilder(
+            ResourceLocation.fromNamespaceAndPath("anvilcraft", "gravity_ring"), 
+            Util.stackFromRegistry(ResourceLocation.fromNamespaceAndPath("projecte", "swiftwolf_rending_gale"))
+        )
+        .pattern(" G ", "GRG", " G ")
+        .ingredient('R', "projecte:iron_band")
+        .ingredient('G', "aether:enchanted_gravitite")
+        .build());
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
