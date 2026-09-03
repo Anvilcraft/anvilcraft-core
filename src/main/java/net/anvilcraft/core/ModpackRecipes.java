@@ -522,28 +522,23 @@ public class ModpackRecipes {
     private static void buildingGadgetsRecipes(RecipesEvent ev) {
         var mapper = new InputReplaceRecipeMapper()
                          .replace(
-                             i
-                             -> i.test(new ItemStack(net.minecraft.world.item.Items.IRON_INGOT)),
+                             "#c:ingots/iron",
                              Util.ingredientFromString("justdirethings:ferricore_ingot")
                          )
                          .replace(
-                             i
-                             -> i.test(new ItemStack(net.minecraft.world.item.Items.DIAMOND)),
+                             "#c:gems/diamond",
                              Util.ingredientFromString("justdirethings:blazegold_ingot")
                          )
                          .replace(
-                             i
-                             -> i.test(new ItemStack(net.minecraft.world.item.Items.EMERALD)),
+                             "#c:gems/emerald",
                              Util.ingredientFromString("justdirethings:celestigem")
                          )
                          .replace(
-                             i
-                             -> i.test(new ItemStack(net.minecraft.world.item.Items.REDSTONE)),
+                             "#c:dusts/redstone",
                              Util.ingredientFromString("actuallyadditions:restonia_crystal")
                          )
                          .replace(
-                             i
-                             -> i.test(new ItemStack(net.minecraft.world.item.Items.LAPIS_LAZULI)),
+                             "#c:gems/lapis",
                              Util.ingredientFromString("actuallyadditions:palis_crystal")
                          );
 
