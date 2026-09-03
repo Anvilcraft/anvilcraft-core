@@ -33,7 +33,7 @@ side = "BOTH"
 [[dependencies.anvilcraft]]
 modId = "anvillib"
 type = "required"
-versionRange = "[1.4,)"
+versionRange = "[1.4.1,)"
 ordering = "NONE"
 side = "BOTH"
 

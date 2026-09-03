@@ -289,6 +289,15 @@ public class ModpackRecipes {
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "augment/flight"));
 
+        UniversalTagMapper tagMapper = new UniversalTagMapper();
+        tagMapper.addPredicate(r -> r.id().getNamespace().startsWith("modern_industrialization"));
+        tagMapper.addPredicate(r -> r.id().getPath().contains("mi_cutting_machine"));
+        tagMapper.addReplacement("modern_industrialization:plant_oil", "c:plantoil");
+        tagMapper.addReplacement("modern_industrialization:lubricant", "c:lubricant");
+        tagMapper.addReplacement("modern_industrialization:naphtha", "c:naphtha");
+        tagMapper.addReplacement("modern_industrialization:coke", "c:coal_coke");
+        ev.mapRecipes(tagMapper);
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
