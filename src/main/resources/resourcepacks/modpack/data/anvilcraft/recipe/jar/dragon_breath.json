@@ -1,0 +1,26 @@
+{
+  "type": "ftbstuff:jar",
+  "input_fluids": [
+    {
+      "amount": 400,
+      "fluid": "liquidsource:source"
+    }
+  ],
+  "input_items": [
+    {
+      "count": 1,
+      "tag": "iceandfire:scales/dragon"
+    },
+    {
+      "count": 1,
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "output_items": [
+    {
+      "count": 1,
+      "id": "minecraft:dragon_breath"
+    }
+  ],
+  "temperature": "normal"
+}
