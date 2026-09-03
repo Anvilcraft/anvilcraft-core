@@ -1,0 +1,6 @@
+{
+    "dimension_selector": "anvilcraft:planet_metropolion",
+    "structure_selector": "#anvilcraft:metropolion_only",
+    "allow": true,
+    "priority": 10
+}

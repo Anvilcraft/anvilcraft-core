@@ -1,0 +1,9 @@
+{
+  "dimension": "anvilcraft:orbit_metropolion",
+  "gravity": 0.0,
+  "oxygen": false,
+  "solar_power": 24,
+  "solar_system": "anvilcraft:epsilon_polis",
+  "temperature": -270,
+  "zone": 1
+}
