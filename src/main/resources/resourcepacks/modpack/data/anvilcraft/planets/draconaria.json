@@ -1,0 +1,10 @@
+{
+  "dimension": "anvilcraft:planet_draconaria",
+  "gravity": 9.807,
+  "orbit": "anvilcraft:orbit_draconaria",
+  "oxygen": true,
+  "solar_power": 12,
+  "solar_system": "anvilcraft:beta_mystica",
+  "temperature": 60,
+  "zone": 2
+}
