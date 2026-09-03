@@ -287,6 +287,8 @@ public class ModpackRecipes {
         .ingredient('G', "aether:enchanted_gravitite")
         .build());
 
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "augment/flight"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
