@@ -1,0 +1,22 @@
+{
+  "type": "enderio:sag_milling",
+  "energy": 2400,
+  "input": {
+    "item": "enderio_endergy:vivid_alloy_nugget"
+  },
+  "outputs": [
+    {
+      "item": {
+        "count": 8,
+        "id": "projecte:medium_covalence_dust"
+      }
+    },
+    {
+      "chance": 0.1,
+      "item": {
+        "count": 4,
+        "id": "projecte:medium_covalence_dust"
+      }
+    }
+  ]
+}

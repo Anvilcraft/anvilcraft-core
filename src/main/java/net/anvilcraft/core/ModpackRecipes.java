@@ -30,7 +30,10 @@ public class ModpackRecipes {
     private static void onRecipeReload(RecipesEvent ev) {
         if (!Config.MODPACK_MODE.get()) return;
 
-        ev.removeRecipesMatching((r) -> r.id().getNamespace().equals("projecte"));
+        ev.removeRecipesMatching(
+            (r) -> r.id().getNamespace().equals("projecte") 
+            && !projecteWhitelist(r.id())
+        );
 
         TagKey<Item> resin =
             TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", "resin"));
@@ -848,4 +851,14 @@ public class ModpackRecipes {
             );
         }
     }
+
+    private static boolean projecteWhitelist(ResourceLocation id) {
+        return id.getPath().startsWith("dm_")
+            || id.getPath().startsWith("rm_")
+            || id.getPath().startsWith("gem_")
+            || id.getPath().startsWith("klein_star")
+            || id.getPath().endsWith("alchemical_bag")
+            || id.getPath().equals("alchemical_chest");
+    }
+
 }
