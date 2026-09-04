@@ -292,6 +292,9 @@ public class ModpackRecipes {
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "augment/flight"));
 
+        ev.removeRecipesMatching(r -> r.id().getNamespace().equals("naturescompass"));
+        ev.removeRecipesMatching(r -> r.id().getNamespace().equals("explorerscompass"));
+
         UniversalTagMapper tagMapper = new UniversalTagMapper();
         tagMapper.addPredicate(r -> r.id().getNamespace().startsWith("modern_industrialization"));
         tagMapper.addPredicate(r -> r.id().getPath().contains("mi_cutting_machine"));

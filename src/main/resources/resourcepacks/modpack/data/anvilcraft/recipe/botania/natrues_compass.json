@@ -1,0 +1,20 @@
+{
+  "type": "botania:elven_trade",
+  "ingredients": [
+    {
+      "item": "minecraft:compass"
+    },
+    {
+      "item": "enderio_endergy:vivid_alloy_ingot"
+    },
+    {
+      "item": "botania:terrasteel_ingot"
+    }
+  ],
+  "output": [
+    {
+      "count": 1,
+      "id": "naturescompass:naturescompass"
+    }
+  ]
+}
