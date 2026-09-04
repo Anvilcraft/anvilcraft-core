@@ -292,10 +292,13 @@ public class ModpackRecipes {
         UniversalTagMapper tagMapper = new UniversalTagMapper();
         tagMapper.addPredicate(r -> r.id().getNamespace().startsWith("modern_industrialization"));
         tagMapper.addPredicate(r -> r.id().getPath().contains("mi_cutting_machine"));
+        tagMapper.addPredicate(r -> r.id().getNamespace().equals("tfmg"));
         tagMapper.addReplacement("modern_industrialization:plant_oil", "c:plantoil");
         tagMapper.addReplacement("modern_industrialization:lubricant", "c:lubricant");
         tagMapper.addReplacement("modern_industrialization:naphtha", "c:naphtha");
         tagMapper.addReplacement("modern_industrialization:coke", "c:coal_coke");
+        tagMapper.addReplacement("tfmg:hardened_planks", "immersiveengineering:treated_wood");
+        tagMapper.addReplacement("tfmg:heavy_plate", "c:plates/steel");
         ev.mapRecipes(tagMapper);
 
         miningGadgetsRecipes(ev);

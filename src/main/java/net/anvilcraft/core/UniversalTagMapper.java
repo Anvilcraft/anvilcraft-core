@@ -43,7 +43,7 @@ public class UniversalTagMapper implements IRecipeMapper {
                 return new RecipeHolder<>(t.id(), recipe);
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            AnvilcraftCore.LOGGER.error("ALEC: " + t.id(), e);
         }
         return t;
     }
