@@ -14,7 +14,9 @@
     "MixinComponentWorkshop",
     "MixinVillages",
     "MixinJsonEye",
-    "MixinJigsawStructure"
+    "MixinJigsawStructure",
+    "MixinSlotFluidHandler",
+    "MixinMIFluidStorageFluidHandler"
   ],
   "client": [
     "client.AccessorLoadingOverlay",

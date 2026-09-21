@@ -104,6 +104,7 @@ dependencies {
     compileOnly "maven.modrinth:tIm2nV03:uNRARSH2" // Immersive Engineering
     compileOnly "maven.modrinth:ZJTGwAND:aqYxfNAS" // End Remastered
     compileOnly "maven.modrinth:bnrJEOg5:WOtbxCZ2" // Antarchy
+    compileOnly "maven.modrinth:Gov5Dboq:E1nD4PKl" // Modern Industrialization
     compileOnly "vazkii.botania:botania-neoforge-1.21.1:454-SNAPSHOT"
     implementation "net.anvilcraft:anvillib-21-neoforge:1.4.2"
 }
