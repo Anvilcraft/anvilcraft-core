@@ -1,0 +1,33 @@
+{
+    "type": "ae2:transform",
+    "circumstance": {
+        "type": "fluid",
+        "tag": "c:experience"
+    },
+    "ingredients": [
+        {
+            "item": "antarchy:lucid_eye"
+        },
+        {
+            "item": "antarchy:kraken_tentacle"
+        },
+        {
+            "item": "powah:crystal_nitro"
+        },
+        {
+            "item": "fdbosses:fire_and_ice_core"
+        },
+        {
+            "item": "fdbosses:lightning_core"
+        },
+        {
+            "item": "the_bumblezone:royal_jelly_block"
+        },
+        {
+            "item": "cognition:primordial_assembly"
+        }
+    ],
+    "result": {
+        "id": "endrem:gargantos_eye"
+    }
+}

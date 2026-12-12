@@ -30,6 +30,8 @@ public class ModpackEyes {
         eyes.add(new JsonEye("olympian_eye", "common"));
         eyes.add(new JsonEye("sandworm_eye", "common"));
         eyes.add(new JsonEye("leviathan_eye", "epic"));
+        eyes.add(new JsonEye("gargantos_eye", "epic"));
+        eyes.add(new JsonEye("quasar_eye", "common"));
     }
 
 }
