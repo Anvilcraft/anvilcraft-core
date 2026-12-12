@@ -307,6 +307,8 @@ public class ModpackRecipes {
         tagMapper.addReplacement("tfmg:heavy_plate", "c:plates/steel");
         ev.mapRecipes(tagMapper);
 
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "invar_ingot_crafted_with_ingots"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);
