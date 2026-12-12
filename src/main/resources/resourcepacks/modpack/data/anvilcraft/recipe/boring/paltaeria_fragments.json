@@ -1,0 +1,15 @@
+{
+  "type": "embers:boring",
+  "dimensions": [
+    "anvilcraft:planet_living"
+  ],
+  "max_height": -57,
+  "output": {
+    "id": "spectrum:paltaeria_fragments"
+  },
+  "required_block": {
+    "amount": 3,
+    "block_tag": "embers:world_bottom"
+  },
+  "weight": 8
+}
