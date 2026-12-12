@@ -24,6 +24,9 @@ public class RenderHelper {
         // This shader is somehow borked on Intel. Not My fault!
         if (!GlUtil.getVendor().equals("Intel")) {
             RenderSystem.setShader(() -> AnvilcraftCoreShaders.SPLASH);
+            if (AnvilcraftCoreShaders.SPLASH.getName().endsWith("splash2")) {
+                shaderTime = shaderTime % 2400;
+            }
             AnvilcraftCoreShaders.SPLASH.getUniform("Time").set(shaderTime / 20.0f);
             RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, alpha);
             BufferBuilder buf = Tesselator.getInstance().begin(
