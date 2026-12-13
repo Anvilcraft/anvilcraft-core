@@ -1,0 +1,23 @@
+{
+  "type": "excessive_utilities:qed",
+  "crystal_ticks": 300,
+  "pattern": {
+    "key": {
+      "E": {
+        "item": "minecraft:ender_eye"
+      },
+      "A": {
+        "item": "anvilcraft:alec_essence"
+      }
+    },
+    "pattern": [
+      "AAA",
+      "AEA",
+      "AAA"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "endrem:alec_eye"
+  }
+}
