@@ -1,0 +1,6 @@
+{
+    "type": "botania:mana_infusion",
+    "input": { "item": "ae2:item_cell_housing" },
+    "mana": 10000,
+    "output": { "count": 1, "id": "appbot:mana_cell_housing" }
+}

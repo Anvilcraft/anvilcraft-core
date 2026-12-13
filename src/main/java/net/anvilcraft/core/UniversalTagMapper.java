@@ -72,12 +72,14 @@ public class UniversalTagMapper implements IRecipeMapper {
                 } else if (e.getKey() instanceof String key && key.contains("output")) {
                     continue;
                 } else {
-                    wasModified |= visit(e.getValue());
+                    wasModified |= this.visit(e.getValue());
                 }
             }
             modify.run();
         } else if (obj instanceof Collection col) {
-            wasModified = col.stream().anyMatch(this::visit);
+            for (Object element : col) {
+                wasModified |= this.visit(element);
+            }
         }
         return wasModified;
     }

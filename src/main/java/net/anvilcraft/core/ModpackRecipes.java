@@ -303,8 +303,19 @@ public class ModpackRecipes {
         tagMapper.addReplacement("modern_industrialization:lubricant", "c:lubricant");
         tagMapper.addReplacement("modern_industrialization:naphtha", "c:naphtha");
         tagMapper.addReplacement("modern_industrialization:coke", "c:coal_coke");
+        tagMapper.addReplacement("modern_industrialization:oxygen", "c:oxygen");
+        tagMapper.addReplacement("modern_industrialization:hydrogen", "c:hydrogen");
+        tagMapper.addReplacement("modern_industrialization:sulfuric_acid", "c:sulfuric_acid");
+        tagMapper.addReplacement("modern_industrialization:ethylene", "c:ethylene");
+        tagMapper.addReplacement("modern_industrialization:hydrochloric_acid", "c:hydrochloric_acid");
+        tagMapper.addReplacement("modern_industrialization:ethanol", "c:ethanol");
+        tagMapper.addReplacement("modern_industrialization:chlorine", "c:chlorine");
         tagMapper.addReplacement("tfmg:hardened_planks", "immersiveengineering:treated_wood");
         tagMapper.addReplacement("tfmg:heavy_plate", "c:plates/steel");
+        tagMapper.addReplacement("tfmg:silicon_ingot", "c:silicon");
+        tagMapper.addReplacement("tfmg:ethylene", "c:ethylene");
+        tagMapper.addReplacement("tfmg:bauxite_powder", "c:dusts/bauxite");
+        tagMapper.addReplacement("modern_industrialization:bauxite_dust", "c:dusts/bauxite");
         ev.mapRecipes(tagMapper);
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "invar_ingot_crafted_with_ingots"));
@@ -329,6 +340,7 @@ public class ModpackRecipes {
         mffsRecipes(ev);
         stevesCartsRecipes(ev);
         modernIndustrializationRecipes(ev);
+        placesRecipes(ev);
         addQuartzRecipes(ev);
         avaritiaRecipes(ev);
     }
@@ -846,6 +858,17 @@ public class ModpackRecipes {
             return id.getNamespace().equals("modern_industrialization")
          && Arrays.stream(toRemove).anyMatch(it -> id.getPath().equals(it));
         });
+    }
+
+    private static void placesRecipes(RecipesEvent ev) {
+        ev.registerRecipe(new ShapelessRecipeBuilder(
+            ResourceLocation.fromNamespaceAndPath("anvilcraft", "paper_from_paper_stack"),
+            new ItemStack(net.minecraft.world.item.Items.PAPER, 2)
+        ).ingredient("places:paper_stack").build());
+        ev.registerRecipe(new ShapelessRecipeBuilder(
+            ResourceLocation.fromNamespaceAndPath("anvilcraft", "paper_from_paper_stack_tall"),
+            new ItemStack(net.minecraft.world.item.Items.PAPER, 4)
+        ).ingredient("places:paper_stack_tall").build());
     }
 
     private static void addQuartzRecipes(RecipesEvent ev) {
