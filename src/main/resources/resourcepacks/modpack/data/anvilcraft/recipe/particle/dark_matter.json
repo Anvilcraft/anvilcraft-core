@@ -2,7 +2,7 @@
   "type": "oritech:particle_collision",
   "ingredients": [
     {
-      "item": "ae2:matter_ball"
+      "item": "ae2:singularity"
     },
     {
       "item": "ae2:matter_ball"
