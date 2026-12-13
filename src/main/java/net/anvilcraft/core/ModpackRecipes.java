@@ -862,6 +862,8 @@ public class ModpackRecipes {
             || id.getPath().startsWith("rm_")
             || id.getPath().startsWith("gem_")
             || id.getPath().startsWith("klein_star")
+            || id.getPath().startsWith("conversions/")
+            || id.getPath().endsWith("_block")
             || id.getPath().endsWith("alchemical_bag")
             || id.getPath().equals("alchemical_chest");
     }
