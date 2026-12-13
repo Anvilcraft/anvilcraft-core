@@ -1,0 +1,64 @@
+{
+  "type": "avaritia:infinity_catalyst",
+  "group": "eternal_singularity",
+  "ingredients": [
+    {
+      "item": "minecraft:bedrock"
+    },
+    {
+      "item": "avaritia:crystal_matrix_ingot"
+    },
+    {
+      "item": "avaritia:neutron_ingot"
+    },
+    {
+      "item": "excessive_utilities:bedrockium_ingot"
+    },
+    {
+      "item": "excessive_utilities:unstable_ingot"
+    },
+    {
+      "item": "avaritia:cosmic_meatballs"
+    },
+    {
+      "item": "avaritia:ultimate_stew"
+    },
+    {
+      "item": "avaritia:endest_pearl"
+    },
+    {
+      "item": "avaritia:eternal_singularity"
+    },
+    {
+      "item": "avaritia:full_matter_cluster"
+    },
+    {
+      "item": "excessive_utilities:tesseract"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "excessive_utilities:opinium_core_contents": {
+          "center": {
+            "count": 1,
+            "id": "minecraft:iron_ingot"
+          },
+          "name": {
+            "translate": "item.excessive_utilities.opinium_core.perfected"
+          },
+          "outer": {
+            "count": 1,
+            "id": "minecraft:nether_star"
+          }
+        }
+      },
+      "items": "excessive_utilities:opinium_core"
+    },
+    {
+      "item": "excessive_utilities:rainbow_stone"
+    },
+    {
+      "item": "projecte:aeternalis_fuel"
+    }
+  ]
+}

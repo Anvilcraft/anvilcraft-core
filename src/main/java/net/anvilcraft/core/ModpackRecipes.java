@@ -322,6 +322,7 @@ public class ModpackRecipes {
         stevesCartsRecipes(ev);
         modernIndustrializationRecipes(ev);
         addQuartzRecipes(ev);
+        avaritiaRecipes(ev);
     }
 
     private static Predicate<RecipeHolder<?>> foreignRecipePredicate(String itemId) {
@@ -855,6 +856,29 @@ public class ModpackRecipes {
                 .build()
             );
         }
+    }
+
+    private static void avaritiaRecipes(RecipesEvent ev) {
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_catalyst"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_ingot"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_helmet"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_chestplate"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_pants"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_boots"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_sword"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_axe"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_shovel"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_pickaxe"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_hoe"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_bow"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_crossbow"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_trident"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_shield"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_mace"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_umbrella"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "infinity_ring"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("avaritia", "enhancement_core"));
+        ev.removeRecipesMatching(r -> r.id().getNamespace().equals("avaritia") && r.id().getPath().contains("creative"));
     }
 
     private static boolean projecteWhitelist(ResourceLocation id) {
