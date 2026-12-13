@@ -308,6 +308,14 @@ public class ModpackRecipes {
         ev.mapRecipes(tagMapper);
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "invar_ingot_crafted_with_ingots"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("minecraft", "dragon_breath"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("celestech", "fundicion/lingote_acero"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("celestech", "horno_arco/lingote_acero"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("electrodynamics", "machine_creative_power_source"));
+
+        for (String suffix : new String[]{"1k", "4k", "16k", "64k", "256k", "1m", "4m", "16m", "64m", "256m"}) {
+            ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("appgen", "crafting/flux_generator_" + suffix));
+        }
 
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
