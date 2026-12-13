@@ -1,0 +1,36 @@
+{
+  "type": "avaritia:shaped_table",
+  "key": {
+    "C": {
+      "item": "minecraft:glowstone"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "M": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "L": {
+      "item": "excessive_utilities:lunar_reactive_dust"
+    },
+    "S": {
+      "type": "neoforge:components",
+      "components": {
+        "excessive_utilities:charge": 600
+      },
+      "items": "excessive_utilities:sun_crystal"
+    }
+  },
+  "pattern": [
+    "CMMMC",
+    "CLSLC",
+    "CSFSC",
+    "CLSLC",
+    "CCCCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "projecte:collector_mk1"
+  },
+  "tier": 2
+}
