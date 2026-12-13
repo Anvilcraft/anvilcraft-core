@@ -1,0 +1,38 @@
+{
+  "type": "molecularmanipulator:matter_fabrication",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "excessive_utilities:eye_of_redstone"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "celestech:quasar_crown"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "avaritia:infinity_catalyst"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "molecularmanipulator:star_marrow_crystal"
+      },
+      "count": 16
+    }
+  ],
+  "results": [
+    {
+      "id": "endrem:quasar_eye",
+      "count": 1
+    }
+  ],
+  "processing_time": 4000,
+  "ae_per_tick": 512,
+  "requires_research": false
+}
