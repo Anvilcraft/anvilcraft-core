@@ -1,0 +1,6 @@
+{
+    "dimension_selector": "anvilcraft:planet_olympion",
+    "structure_selector": "#anvilcraft:olympion_only",
+    "allow": true,
+    "priority": 10
+}
