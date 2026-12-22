@@ -5,7 +5,7 @@
         "chemical": "mekanismgenerators:tritium"
     },
     "item_input": {
-        "count": 1,
+        "count": 16,
         "item": "nuclearscience:celldarkmatter"
     },
     "output": {

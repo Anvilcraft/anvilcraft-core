@@ -11,9 +11,9 @@
       }
     },
     "pattern": [
-      "AAA",
+      " A ",
       "AEA",
-      "AAA"
+      " A "
     ]
   },
   "result": {

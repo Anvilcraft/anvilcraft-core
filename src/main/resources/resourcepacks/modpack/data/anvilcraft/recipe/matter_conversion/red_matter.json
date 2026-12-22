@@ -1,17 +1,41 @@
 {
-    "type": "mekanism:nucleosynthesizing",
-    "chemical_input": {
-        "amount": 4000,
-        "chemical": "mekanism:antimatter"
-    },
-    "duration": 2000,
-    "item_input": {
-        "count": 1,
+  "type": "advanced_ae:reaction",
+  "input_energy": 1000000,
+  "input_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "fluid": "celestech:nebula_gas"
+    }
+  },
+  "input_items": [
+    {
+      "amount": 1,
+      "ingredient": {
         "item": "projecte:dark_matter"
+      }
     },
-    "output": {
-        "count": 1,
-        "id": "projecte:red_matter"
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "mekanism:pellet_antimatter"
+      }
     },
-    "per_tick_usage": false
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "ae2:singularity"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "projecte:aeternalis_fuel"
+      }
+    }
+  ],
+  "output": {
+    "#": 1,
+    "#t": "ae2:i",
+    "id": "projecte:red_matter"
+  }
 }

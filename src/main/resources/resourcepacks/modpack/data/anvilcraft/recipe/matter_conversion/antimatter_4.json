@@ -5,7 +5,7 @@
         "item": "nuclearscience:cellantimatterlarge"
     },
     "output": {
-        "amount": 4,
+        "amount": 40,
         "id": "mekanism:antimatter"
     }
 }

@@ -1,0 +1,11 @@
+{
+    "type": "mekanism:oxidizing",
+    "input": {
+        "count": 1,
+        "item": "nuclearscience:cellantimattersmall"
+    },
+    "output": {
+        "amount": 5,
+        "id": "mekanism:antimatter"
+    }
+}

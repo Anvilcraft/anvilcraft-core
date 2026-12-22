@@ -21,9 +21,9 @@
     },
     {
       "ingredient": {
-        "item": "molecularmanipulator:star_marrow_crystal"
+        "item": "molecularmanipulator:miniature_supernova"
       },
-      "count": 16
+      "count": 1
     }
   ],
   "results": [

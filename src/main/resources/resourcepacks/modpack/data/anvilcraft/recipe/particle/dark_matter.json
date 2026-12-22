@@ -2,7 +2,7 @@
   "type": "oritech:particle_collision",
   "ingredients": [
     {
-      "item": "ae2:singularity"
+      "item": "avaritia:neutron_nugget"
     },
     {
       "item": "ae2:matter_ball"
