@@ -9,6 +9,12 @@ public class Config {
     public static final ModConfigSpec.BooleanValue MODPACK_MODE =
         STARTUP_BUILDER.comment("Is this the Anvilcraft 5 modpack").define("modpackMode", false);
 
+    public static final ModConfigSpec.BooleanValue ADASTRA_TWEAKS =
+        COMMON_BUILDER.comment("Enable AdAstra tweaks").define("adastraTweaks", false);
+
+    public static final ModConfigSpec.IntValue ADASTRA_INTERSTELLAR_TIER =
+        COMMON_BUILDER.comment("Minimum tier for interstellar travel").defineInRange("adastraInterstellarTier", () -> 0, 0, 5);
+
     public static final ModConfigSpec.BooleanValue EMBER_POWERED_ENDOFLAME =
         COMMON_BUILDER.comment("Should Embers be able to power an Endoflame")
             .define("emberPoweredEndoflame", true);

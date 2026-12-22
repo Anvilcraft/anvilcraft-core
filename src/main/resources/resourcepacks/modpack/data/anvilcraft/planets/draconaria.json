@@ -5,6 +5,6 @@
   "oxygen": true,
   "solar_power": 12,
   "solar_system": "anvilcraft:beta_mystica",
-  "temperature": 60,
-  "zone": 2
+  "temperature": 15,
+  "tier": 3
 }

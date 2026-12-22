@@ -17,7 +17,9 @@
     "MixinJigsawStructure",
     "MixinSlotFluidHandler",
     "MixinMIFluidStorageFluidHandler",
-    "MixinIngredient"
+    "MixinIngredient",
+    "MixinAdAstraModUtils",
+    "MixinPlanetsMenu"
   ],
   "client": [
     "client.AccessorLoadingOverlay",
@@ -26,7 +28,8 @@
     "client.MixinMinecraft",
     "client.MixinNeoforgeLoadingOverlay",
     "client.MixinPanoramaRenderer",
-    "client.MixinScreen"
+    "client.MixinScreen",
+    "client.MixinPlanetsScreen"
   ],
   "injectors": {
     "defaultRequire": 1
