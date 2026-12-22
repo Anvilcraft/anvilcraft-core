@@ -1,0 +1,7 @@
+{
+  "dimension": "anvilcraft:planet_quartzos",
+  "name": "Quartzos",
+  "star": "anvilcraft:proxima_delta",
+  "temperature": 313,
+  "orbital_distance": 50
+}

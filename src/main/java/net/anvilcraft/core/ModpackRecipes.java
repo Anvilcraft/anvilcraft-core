@@ -8,6 +8,7 @@ import java.util.function.Predicate;
 
 import net.anvilcraft.anvillib.Util;
 import net.anvilcraft.anvillib.event.Bus;
+import net.anvilcraft.anvillib.recipe.IRecipeMapper;
 import net.anvilcraft.anvillib.recipe.InputReplaceRecipeMapper;
 import net.anvilcraft.anvillib.recipe.RecipesEvent;
 import net.anvilcraft.anvillib.recipe.ShapedRecipeBuilder;
@@ -317,6 +318,25 @@ public class ModpackRecipes {
         tagMapper.addReplacement("tfmg:bauxite_powder", "c:dusts/bauxite");
         tagMapper.addReplacement("modern_industrialization:bauxite_dust", "c:dusts/bauxite");
         ev.mapRecipes(tagMapper);
+
+
+        IRecipeMapper celestechMapper = new InputReplaceRecipeMapper()
+            .replace("#c:ingots/copper", "#c:ingots/osmium")
+            .replace("#c:ingots/invar", "#c:ingots/osmium")
+            .replace("minecraft:copper_ingot", "#c:ingots/osmium");
+        ev.mapRecipes(new IRecipeMapper() {
+
+            @Override
+            public RecipeHolder<?> apply(RecipeHolder<?> t) {
+                return celestechMapper.apply(t);
+            }
+
+            @Override
+            public boolean shouldMap(RecipeHolder<?> recipe) {
+                return recipe.id().getPath().startsWith("mesa/") && recipe.id().getNamespace().equals("celestech") && celestechMapper.shouldMap(recipe);
+            }
+            
+        });
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "invar_ingot_crafted_with_ingots"));
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("minecraft", "dragon_breath"));

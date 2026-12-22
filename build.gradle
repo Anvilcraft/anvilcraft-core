@@ -92,6 +92,9 @@ repositories {
         name = "Curios"
         url = uri("https://maven.theillusivec4.top/")
     }
+    maven {
+        url = "https://cursemaven.com"
+    }
 }
 
 dependencies {
@@ -108,6 +111,7 @@ dependencies {
     compileOnly "maven.modrinth:3ufwT9JF:9pnKHdCG" // AdAstra
     compileOnly "maven.modrinth:RgLrNK7l:SCkdlli6" //Common Storage
     compileOnly "maven.modrinth:G1hIVOrD:x99nCLTm"
+    compileOnly "curse.maven:advanced-rocketry-beyond-1838543:10516748"
     compileOnly "vazkii.botania:botania-neoforge-1.21.1:454-SNAPSHOT"
     implementation "net.anvilcraft:anvillib-21-neoforge:1.4.2"
 }

@@ -1,0 +1,10 @@
+{
+  "dimension": "ad_astra:mars",
+  "name": "Mars",
+  "star": "adv_rocketry:sol",
+  "temperature": 208,
+  "oxygen": false,
+  "gravity": 0.372,
+  "orbital_distance": 200,
+  "icon": "adv_rocketry:legacy/advancedrocketry/planets/marslike"
+}

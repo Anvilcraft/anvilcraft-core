@@ -1,0 +1,10 @@
+{
+  "dimension": "ad_astra:moon",
+  "parent": "adv_rocketry:earth",
+  "oxygen": false,
+  "gravity": 0.166,
+  "name": "Luna",
+  "orbital_distance": 150,
+  "star": "adv_rocketry:sol",
+  "temperature": 200
+}

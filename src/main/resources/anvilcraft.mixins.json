@@ -19,7 +19,8 @@
     "MixinMIFluidStorageFluidHandler",
     "MixinIngredient",
     "MixinAdAstraModUtils",
-    "MixinPlanetsMenu"
+    "MixinPlanetsMenu",
+    "MixinPlanetBiomeCatalog"
   ],
   "client": [
     "client.AccessorLoadingOverlay",

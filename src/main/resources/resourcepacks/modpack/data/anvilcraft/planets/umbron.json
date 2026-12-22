@@ -1,10 +1,10 @@
 {
   "dimension": "anvilcraft:moon_osmior",
-  "gravity": 2.0,
+  "gravity": 9.807,
   "orbit": "anvilcraft:orbit_osmior",
-  "oxygen": false,
+  "oxygen": true,
   "solar_power": 18,
   "solar_system": "anvilcraft:proxmia_delta",
-  "temperature": -100,
+  "temperature": 15,
   "tier": 1
 }

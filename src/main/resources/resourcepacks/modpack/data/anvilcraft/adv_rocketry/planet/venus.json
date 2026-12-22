@@ -1,0 +1,9 @@
+{
+  "dimension": "ad_astra:venus",
+  "name": "Venus",
+  "star": "adv_rocketry:sol",
+  "temperature": 737,
+  "oxygen": false,
+  "gravity": 0.887,
+  "orbital_distance": 100
+}

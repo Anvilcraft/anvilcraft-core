@@ -1,0 +1,7 @@
+{
+  "replace": true,
+  "values": [
+    "#alexscaves:alexs_caves_biomes",
+    "#c:is_cave"
+  ]
+}

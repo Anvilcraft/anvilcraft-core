@@ -1,0 +1,15 @@
+{
+  "values": [
+    "#minecraft:is_overworld",
+    "#c:is_overworld",
+    "#regions_unexplored:all_overworld",
+    "#adv_rocketry:planet_biomes/airless",
+    "#adv_rocketry:planet_biomes/deep_ocean",
+    "#adv_rocketry:planet_biomes/high_pressure",
+    "#adv_rocketry:planet_biomes/ocean",
+    "#adv_rocketry:planet_biomes/scorched",
+    "#adv_rocketry:planet_biomes/shallow_ocean",
+    "#adv_rocketry:planet_biomes/single",
+    "ad_astra:lunar_wastelands"
+  ]
+}

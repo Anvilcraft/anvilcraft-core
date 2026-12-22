@@ -1,0 +1,10 @@
+{
+  "dimension": "anvilcraft:moon_living",
+  "parent": "anvilcraft:silva_arcana",
+  "oxygen": false,
+  "gravity": 0.18,
+  "name": "Selenara",
+  "star": "anvilcraft:beta_mystica",
+  "temperature": 193,
+  "orbital_distance": 150
+}

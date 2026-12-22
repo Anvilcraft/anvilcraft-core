@@ -1,0 +1,8 @@
+{
+  "name": "Proxima Centauri",
+  "temperature": 200,
+  "x": -150,
+  "z": 250,
+  "generated_planets": 4,
+  "generated_gas_giants": 2
+}

@@ -1,0 +1,10 @@
+{
+  "dimension": "ad_astra:mercury",
+  "name": "Mercury",
+  "star": "adv_rocketry:sol",
+  "temperature": 440,
+  "oxygen": false,
+  "gravity": 0.37,
+  "orbital_distance": 50,
+  "icon": "adv_rocketry:legacy/advancedrocketry/planets/lava"
+}

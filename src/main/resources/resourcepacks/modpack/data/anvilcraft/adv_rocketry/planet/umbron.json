@@ -1,0 +1,10 @@
+{
+  "dimension": "anvilcraft:moon_osmior",
+  "parent": "anvilcraft:osmior",
+  "oxygen": false,
+  "gravity": 0.2,
+  "name": "Umbron",
+  "star": "anvilcraft:proxima_delta",
+  "temperature": 173,
+  "orbital_distance": 150
+}
