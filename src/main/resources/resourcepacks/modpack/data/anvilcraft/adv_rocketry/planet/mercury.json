@@ -6,5 +6,6 @@
   "oxygen": false,
   "gravity": 0.37,
   "orbital_distance": 50,
-  "icon": "adv_rocketry:legacy/advancedrocketry/planets/lava"
+  "icon": "adv_rocketry:legacy/advancedrocketry/planets/lava",
+  "known": false
 }

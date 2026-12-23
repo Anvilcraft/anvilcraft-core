@@ -6,5 +6,6 @@
   "name": "Luna",
   "orbital_distance": 150,
   "star": "adv_rocketry:sol",
-  "temperature": 200
+  "temperature": 200,
+  "known": false
 }

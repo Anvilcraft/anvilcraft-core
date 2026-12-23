@@ -1,0 +1,48 @@
+{
+    "replace": true,
+    "values": {
+        "adv_rocketry:hydrogen": {
+            "chance": 1.0
+        },
+        "adv_rocketry:helium": {
+            "chance": 0.9
+        },
+        "adv_rocketry:methane": {
+            "chance": 0.8,
+            "max_gravity": 1.24
+        },
+        "adv_rocketry:ammonia": {
+            "chance": 0.7,
+            "max_gravity": 1.24
+        },
+        "adv_rocketry:nitrogen": {
+            "chance": 0.4,
+            "max_gravity": 1.24
+        },
+        "adv_rocketry:helium3": {
+            "chance": 0.2,
+            "min_gravity": 1.75
+        },
+        "mekanismgenerators:deuterium": {
+            "chance": 0.25
+        },
+        "tfmg:neon": {
+            "chance": 0.2,
+            "min_gravity": 1.25
+        },
+        "modern_industrialization:argon": {
+            "chance": 0.15
+        },
+        "mekanism:ethene": {
+            "chance": 0.2,
+            "max_gravity": 1.24
+        },
+        "modern_industrialization:acetylene": {
+            "chance": 0.1
+        },
+        "tfmg:propane": {
+            "chance": 0.15,
+            "max_gravity": 1.24
+        }
+    }
+}

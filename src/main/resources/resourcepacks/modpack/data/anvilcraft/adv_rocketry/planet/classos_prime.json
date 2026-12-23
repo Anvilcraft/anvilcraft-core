@@ -2,5 +2,6 @@
   "dimension": "anvilcraft:planet_alpha",
   "name": "Classos Prime",
   "star": "anvilcraft:alpha_classos",
-  "temperature": 286
+  "temperature": 286,
+  "known": false
 }

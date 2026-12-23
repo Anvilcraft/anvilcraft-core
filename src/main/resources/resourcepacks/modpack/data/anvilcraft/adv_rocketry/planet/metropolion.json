@@ -3,5 +3,6 @@
   "name": "Metropolion",
   "star": "anvilcraft:epsilon_polis",
   "temperature": 300,
-  "orbital_distance": 150
+  "orbital_distance": 150,
+  "known": false
 }

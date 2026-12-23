@@ -3,5 +3,6 @@
   "name": "Silva Penumbra",
   "star": "anvilcraft:beta_mystica",
   "temperature": 286,
-  "orbital_distance": 400
+  "orbital_distance": 400,
+  "known": false
 }

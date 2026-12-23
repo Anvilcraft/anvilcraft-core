@@ -1,6 +1,7 @@
 {
     "replace": false,
     "values": [
-        "tfmg:hydrogen"
+        "tfmg:hydrogen",
+        "celestech:hydrogen"
     ]
 }

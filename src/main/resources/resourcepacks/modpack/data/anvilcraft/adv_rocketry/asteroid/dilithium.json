@@ -1,0 +1,15 @@
+{
+  "distance": 50,
+  "mass": 50,
+  "mass_variability": 0.4,
+  "richness": 0.25,
+  "richness_variability": 0.3,
+  "probability": 20.0,
+  "time_multiplier": 1.0,
+  "ores": [
+    {
+      "item": "adv_rocketry:dilithium_ore",
+      "weight": 1.0
+    }
+  ]
+}

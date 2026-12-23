@@ -6,5 +6,6 @@
   "name": "Umbron",
   "star": "anvilcraft:proxima_delta",
   "temperature": 173,
-  "orbital_distance": 150
+  "orbital_distance": 150,
+  "known": false
 }

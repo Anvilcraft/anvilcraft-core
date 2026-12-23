@@ -4,5 +4,8 @@
   "star": "anvilcraft:epsilon_polis",
   "temperature": 270,
   "orbital_distance": 50,
-  "known": false
+  "known": false,
+  "warp_artifacts": [
+    "antarchy:big_bertha"
+  ]
 }

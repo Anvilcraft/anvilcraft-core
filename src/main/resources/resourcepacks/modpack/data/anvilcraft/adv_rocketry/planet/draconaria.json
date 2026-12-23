@@ -3,5 +3,6 @@
   "name": "Draconaria",
   "star": "anvilcraft:beta_mystica",
   "temperature": 1144,
-  "orbital_distance": 50
+  "orbital_distance": 50,
+  "known": false
 }

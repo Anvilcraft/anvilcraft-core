@@ -4,5 +4,6 @@
       "type": "neoforge:false"
     }
   ],
-  "name": "Tholin"
+  "name": "Tholin",
+  "known": false
 }

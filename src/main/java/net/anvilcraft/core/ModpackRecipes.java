@@ -262,9 +262,10 @@ public class ModpackRecipes {
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("mekanismgenerators", "generator/wind"));
 
-        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "foundry/alloy/steel"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "foundry/alloy/compat/enderio/soularium"));
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "mixing/compat/create/steel"));
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "compat/enderio/alloy/steel"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("oritech", "foundry/alloy/steel"));
 
         ev.removeRecipesMatching(r -> {
             if (!r.id().getNamespace().equals("oritech")) return false;
@@ -347,6 +348,20 @@ public class ModpackRecipes {
         for (String suffix : new String[]{"1k", "4k", "16k", "64k", "256k", "1m", "4m", "16m", "64m", "256m"}) {
             ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("appgen", "crafting/flux_generator_" + suffix));
         }
+
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("adv_rocketry", "legacy/platepress"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("adv_rocketry", "processing/ingotsteel"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("adv_rocketry", "processing/iocircuitboard_prec"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("adv_rocketry", "processing/controlcircuitboard_prec"));
+
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("adv_rocketry", "legacy/iocircuitboard"),
+            new InputReplaceRecipeMapper().replace("#minecraft:wooden_slabs", "#anvilcraft:control_circuit")
+        );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("adv_rocketry", "legacy/controlcircuitboard"),
+            new InputReplaceRecipeMapper().replace("#minecraft:wooden_slabs", "#anvilcraft:control_circuit")
+        );
 
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);

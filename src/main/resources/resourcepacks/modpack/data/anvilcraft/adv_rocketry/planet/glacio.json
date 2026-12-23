@@ -2,5 +2,6 @@
   "dimension": "ad_astra:glacio",
   "name": "Glacio",
   "star": "adv_rocketry:proxima_centauri",
-  "temperature": 253
+  "temperature": 253,
+  "known": false
 }

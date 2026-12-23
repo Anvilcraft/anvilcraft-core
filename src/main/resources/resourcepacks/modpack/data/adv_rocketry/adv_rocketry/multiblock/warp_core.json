@@ -1,0 +1,43 @@
+{
+  "controller": "adv_rocketry:warp_core",
+  "keys": {
+    "I": {
+      "any": [
+        "adv_rocketry:block_item_input_block"
+      ]
+    },
+    "S": {
+      "any": [
+        "adv_rocketry:block_structure_block"
+      ]
+    },
+    "X": {
+      "any": [
+        "#anvilcraft:tier_4_rocket_block"
+      ]
+    },
+    "g": {
+      "any": [
+        "ad_astra:calorite_block"
+      ]
+    }
+  },
+  "layers": [
+    [
+      "XXX",
+      "XIX",
+      "XXX"
+    ],
+    [
+      " S ",
+      "SgS",
+      " S "
+    ],
+    [
+      "XcX",
+      "XgX",
+      "XXX"
+    ]
+  ],
+  "order": 14
+}

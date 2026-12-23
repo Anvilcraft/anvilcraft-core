@@ -4,5 +4,6 @@
       "type": "neoforge:false"
     }
   ],
-  "name": "Rime"
+  "name": "Rime",
+  "known": false
 }

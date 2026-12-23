@@ -6,5 +6,6 @@
   "oxygen": false,
   "gravity": 0.372,
   "orbital_distance": 200,
-  "icon": "adv_rocketry:legacy/advancedrocketry/planets/marslike"
+  "icon": "adv_rocketry:legacy/advancedrocketry/planets/marslike",
+  "known": false
 }

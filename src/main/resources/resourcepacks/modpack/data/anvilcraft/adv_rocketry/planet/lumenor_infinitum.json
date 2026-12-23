@@ -3,5 +3,6 @@
   "name": "Lumenor Infinitum",
   "star": "anvilcraft:beta_mystica",
   "temperature": 286,
-  "orbital_distance": 100
+  "orbital_distance": 100,
+  "known": false
 }

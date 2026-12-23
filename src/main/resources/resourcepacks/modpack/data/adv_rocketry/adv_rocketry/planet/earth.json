@@ -4,5 +4,6 @@
   "star": "adv_rocketry:sol",
   "structures": true,
   "temperature": 286,
-  "orbital_distance": 150
+  "orbital_distance": 150,
+  "known": false
 }

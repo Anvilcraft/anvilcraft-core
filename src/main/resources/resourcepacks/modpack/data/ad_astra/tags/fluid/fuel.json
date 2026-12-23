@@ -1,0 +1,11 @@
+{
+    "replace": true,
+    "values": [
+        "adv_rocketry:rocket_fuel",
+        "enderio:fluid_rocket_fuel_still",
+        "#c:kerosene",
+        "#c:lpg",
+        "#c:gasoline",
+        "#c:ethanol"
+    ]
+}

@@ -92,7 +92,7 @@ public class Recipes {
                     new SerializedComponents.Fluid("anvilcraft:molten_crude_steel", 2),
                     new SerializedComponents.Fluid("anvilcraft:molten_dark_steel", 2)
                 }, 
-                new SerializedComponents.FluidTag("c:molten_steel", 4)
+                new SerializedComponents.Fluid("tfmg:molten_steel", 4)
             );
             ev.registerRecipe(
                 AnvilcraftCore.id("steel_mixing"), 

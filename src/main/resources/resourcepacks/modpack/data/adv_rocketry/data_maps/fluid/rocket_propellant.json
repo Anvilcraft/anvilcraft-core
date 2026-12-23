@@ -1,0 +1,47 @@
+{
+    "replace": true,
+    "values": {
+        "adv_rocketry:rocket_fuel": {
+            "monopropellant": 0.8
+        },
+        "enderio:fluid_rocket_fuel_still": {
+            "monopropellant": 2.0
+        },
+        "#c:kerosene": {
+            "monopropellant": 1.6
+        },
+        "#c:lpg": {
+            "monopropellant": 1.4
+        },
+        "#c:gasoline": {
+            "monopropellant": 1.3
+        },
+        "#c:ethanol": {
+            "monopropellant": 1.0
+        },
+        "#c:hydrogen": {
+            "nuclear": 1.0,
+            "nuclear_thrust": 35
+        },
+        "#c:deuterium": {
+            "nuclear": 1.1,
+            "nuclear_thrust": 40
+        },
+        "#c:helium": {
+            "nuclear": 0.9,
+            "nuclear_thrust": 30
+        },
+        "#c:argon": {
+            "nuclear": 0.4,
+            "nuclear_thrust": 60
+        },
+        "#c:methane": {
+            "nuclear": 0.8,
+            "nuclear_thrust": 45
+        },
+        "adv_rocketry:ammonia": {
+            "nuclear": 0.7,
+            "nuclear_thrust": 45
+        }
+    }
+}
