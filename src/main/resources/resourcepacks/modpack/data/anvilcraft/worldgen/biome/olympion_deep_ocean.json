@@ -1,14 +1,12 @@
 {
   "has_precipitation": true,
-  "temperature": 0.0,
-  "downfall": 0.5,
+  "temperature": 0.5,
+  "downfall": 0.6,
   "effects": {
     "sky_color": 7907327,
-    "fog_color": 13092807,
+    "fog_color": 12638463,
     "water_color": 4159204,
-    "water_fog_color": 329011,
-    "grass_color": 8368696,
-    "foliage_color": 6975545
+    "water_fog_color": 329011
   },
   "spawners": {
     "monster": [],
@@ -52,13 +50,14 @@
       "minecraft:ore_lapis",
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper",
-      "minecraft:ore_emerald"
+      "minecraft:underwater_magma"
     ],
     [],
     [],
-    [],
     [
-      "minecraft:freeze_top_layer"
-    ]
+      "minecraft:seagrass_normal",
+      "minecraft:kelp_cold"
+    ],
+    []
   ]
 }
