@@ -1,0 +1,15 @@
+{
+  "name": "Gamma Torion",
+  "x": 310,
+  "z": 220,
+  "size": 2,
+  "generated_planets": 5,
+  "generated_gas_giants": 2,
+  "companions": [
+    {
+        "size": 2,
+        "name": "Gamma Torion Secundus",
+        "separation": 20
+    }
+  ]
+}
