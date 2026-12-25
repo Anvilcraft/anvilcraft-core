@@ -1,7 +1,6 @@
 package net.anvilcraft.core;
 
 import com.mojang.blaze3d.platform.GlStateManager;
-import com.mojang.blaze3d.platform.GlUtil;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.BufferBuilder;
 import com.mojang.blaze3d.vertex.BufferUploader;
@@ -10,6 +9,9 @@ import com.mojang.blaze3d.vertex.Tesselator;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
+
+import java.util.Objects;
+
 import org.joml.Matrix4f;
 import org.joml.Vector3f;
 import org.lwjgl.opengl.GL30C;
@@ -22,10 +24,11 @@ public class RenderHelper {
 
     public static void renderSplashScreen(float alpha) {
         // This shader is somehow borked on Intel. Not My fault!
-        if (!GlUtil.getVendor().equals("Intel")) {
+        if (AnvilcraftCoreShaders.ACTIVE != null) {
+            Objects.requireNonNull(AnvilcraftCoreShaders.SPLASH);
             RenderSystem.setShader(() -> AnvilcraftCoreShaders.SPLASH);
-            if (AnvilcraftCoreShaders.SPLASH.getName().endsWith("splash2")) {
-                shaderTime = shaderTime % 2400;
+            if (AnvilcraftCoreShaders.ACTIVE.maxTime() > 0) {
+                shaderTime = shaderTime % AnvilcraftCoreShaders.ACTIVE.maxTime();
             }
             AnvilcraftCoreShaders.SPLASH.getUniform("Time").set(shaderTime / 20.0f);
             RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, alpha);
