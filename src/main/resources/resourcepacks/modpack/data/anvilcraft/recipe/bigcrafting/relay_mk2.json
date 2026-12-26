@@ -8,7 +8,7 @@
       "item": "minecraft:furnace"
     },
     "M": {
-      "item": "projecte:dark_matter"
+      "item": "#anvilcraft:dark_matter"
     },
     "L": {
       "item": "excessive_utilities:lunar_reactive_dust"

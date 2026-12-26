@@ -363,6 +363,8 @@ public class ModpackRecipes {
             new InputReplaceRecipeMapper().replace("#minecraft:wooden_slabs", "#anvilcraft:control_circuit")
         );
 
+        ev.mapRecipes(new InputReplaceRecipeMapper().replace("projecte:dark_matter", "#anvilcraft:dark_matter"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);

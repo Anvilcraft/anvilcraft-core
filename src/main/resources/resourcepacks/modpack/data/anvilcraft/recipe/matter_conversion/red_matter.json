@@ -11,7 +11,7 @@
     {
       "amount": 1,
       "ingredient": {
-        "item": "projecte:dark_matter"
+        "tag": "anvilcraft:dark_matter"
       }
     },
     {
