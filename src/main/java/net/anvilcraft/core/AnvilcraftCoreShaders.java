@@ -24,7 +24,6 @@ public class AnvilcraftCoreShaders {
     // This method is called from SplashOverlayMixin as Forge has no fitting event that
     // fires early enough (and not too early).
     public static void registerShaders() {
-        // This shader is somehow borked on Intel. Not My fault!
         AnvilcraftCore.LOGGER.info("Registering Shaders");
 
         if (GlUtil.getVendor().equals("Intel")) {
@@ -48,6 +47,13 @@ public class AnvilcraftCoreShaders {
             AnvilcraftCore.LOGGER.error("Error registering shaders", e);
             throw new RuntimeException(e);
         }
+    }
+
+    public static boolean isActive() {
+        if (Config.CUSTOM_BACKGROUNDS.get() && ACTIVE == null) {
+            registerShaders();
+        }
+        return Config.CUSTOM_BACKGROUNDS.get() && ACTIVE != null;
     }
 
     public static record Shader(ResourceLocation location, int maxTime, boolean intelCompatible) {

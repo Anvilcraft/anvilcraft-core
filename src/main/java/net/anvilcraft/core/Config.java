@@ -9,6 +9,9 @@ public class Config {
     public static final ModConfigSpec.BooleanValue MODPACK_MODE =
         STARTUP_BUILDER.comment("Is this the Anvilcraft 5 modpack").define("modpackMode", false);
 
+    public static final ModConfigSpec.BooleanValue CUSTOM_BACKGROUNDS =
+        STARTUP_BUILDER.comment("Should the custom splash backgrounds be used?").define("customBackgrounds", false);  
+
     public static final ModConfigSpec.BooleanValue ADASTRA_TWEAKS =
         COMMON_BUILDER.comment("Enable AdAstra tweaks").define("adastraTweaks", false);
 

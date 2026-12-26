@@ -15,6 +15,8 @@ import java.lang.reflect.Method;
 import java.util.List;
 import java.util.Optional;
 import java.util.function.Consumer;
+
+import net.anvilcraft.core.AnvilcraftCoreShaders;
 import net.anvilcraft.core.ProgressBarRenderer;
 import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
@@ -36,7 +38,6 @@ import org.joml.Matrix4f;
 import org.lwjgl.opengl.GL30C;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Overwrite;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -122,13 +123,15 @@ public class MixinNeoforgeLoadingOverlay extends LoadingOverlay {
         this.progressBarBB = new SimpleBufferBuilder(1);
     }
 
-    @Overwrite
-    public void render(
+    @Inject(method = "render", at = @At("HEAD"), cancellable = true)
+    public void onRender(
         final GuiGraphics graphics,
         final int         mouseX,
         final int         mouseY,
-        final float       partialTick
+        final float       partialTick,
+        CallbackInfo ci
     ) {
+        if (!AnvilcraftCoreShaders.isActive()) return;
         AccessorLoadingOverlay acc = (AccessorLoadingOverlay) (Object) this;
 
         super.render(graphics, mouseX, mouseY, partialTick);
@@ -253,6 +256,7 @@ public class MixinNeoforgeLoadingOverlay extends LoadingOverlay {
                 );
             }
         }
+        ci.cancel();
     }
 
     @Shadow

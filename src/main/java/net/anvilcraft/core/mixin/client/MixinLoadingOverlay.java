@@ -17,11 +17,13 @@ import net.minecraft.util.Mth;
 import org.lwjgl.opengl.GL31;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Overwrite;
 import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(LoadingOverlay.class)
-public class MixinLoadingOverlay extends Overlay {
+public abstract class MixinLoadingOverlay extends Overlay {
     @Shadow
     @Final
     private Minecraft minecraft;
@@ -47,12 +49,9 @@ public class MixinLoadingOverlay extends Overlay {
     @Final
     private boolean fadeIn;
 
-    /**
-     * @reason Replaces the vanilla spash screen
-     * @author LordMZTE
-     */
-    @Overwrite
-    public void render(GuiGraphics guiGraphics, int mouseX, int mouseY, float delta) {
+    @Inject(method = "render", at = @At("HEAD"), cancellable = true)
+    public void onRender(GuiGraphics guiGraphics, int mouseX, int mouseY, float delta, CallbackInfo ci) {
+        if (!AnvilcraftCoreShaders.isActive()) return;
         if (AnvilcraftCoreShaders.SPLASH == null) { AnvilcraftCoreShaders.registerShaders(); }
         int  i = guiGraphics.guiWidth();
         long k = Util.getMillis();
@@ -118,7 +117,7 @@ public class MixinLoadingOverlay extends Overlay {
         this.currentProgress =
             Mth.clamp(this.currentProgress * 0.95F + f6 * 0.050000012F, 0.0F, 1.0F);
         if (f < 1.0F) {
-            this.drawProgressBar(
+            this.customDrawProgressBar(
                 guiGraphics,
                 (i - (int) d0) / 2,
                 k1 - 5,
@@ -143,10 +142,10 @@ public class MixinLoadingOverlay extends Overlay {
                     .init(this.minecraft, guiGraphics.guiWidth(), guiGraphics.guiHeight());
             }
         }
+        ci.cancel();
     }
 
-    @Overwrite
-    private void drawProgressBar(
+    private void customDrawProgressBar(
         GuiGraphics guiGraphics,
         int         minX,
         int         minY,
