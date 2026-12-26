@@ -363,7 +363,12 @@ public class ModpackRecipes {
             new InputReplaceRecipeMapper().replace("#minecraft:wooden_slabs", "#anvilcraft:control_circuit")
         );
 
-        ev.mapRecipes(new InputReplaceRecipeMapper().replace("projecte:dark_matter", "#anvilcraft:dark_matter"));
+        UniversalTagMapper darkMatterMapper = new UniversalTagMapper();
+        darkMatterMapper.addPredicate(r -> r.id().getNamespace().equals("projecte"));
+        darkMatterMapper.addPredicate(r -> r.id().getNamespace().equals("celestech"));
+        darkMatterMapper.addReplacement("projecte:dark_matter", "anvilcraft:dark_matter");
+        darkMatterMapper.addReplacement("celestech:dark_matter", "anvilcraft:dark_matter");
+        ev.mapRecipes(darkMatterMapper);
 
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
