@@ -30,6 +30,8 @@ public class Config {
             .comment("Should the custom splash backgrounds be used?")
             .define("customBackgrounds", false);  
 
+        COMMON_BUILDER.push("adastra");
+
         ADASTRA_TWEAKS = COMMON_BUILDER
             .comment("Enable AdAstra tweaks")
             .define("adastraTweaks", false);
@@ -37,6 +39,10 @@ public class Config {
         ADASTRA_INTERSTELLAR_TIER = COMMON_BUILDER
             .comment("Minimum tier for interstellar travel")
             .defineInRange("adastraInterstellarTier", () -> 0, 0, 5);
+        
+        COMMON_BUILDER.pop();
+
+        COMMON_BUILDER.push("botania");
 
         EMBER_POWERED_ENDOFLAME = COMMON_BUILDER
             .comment("Should Embers be able to power an Endoflame")
@@ -61,6 +67,8 @@ public class Config {
                 "How much Botania mana should one Irons Spells and Spellbooks mana be equal to"
             )
             .defineInRange("manaRatio", () -> 1000.0, 0, Float.MAX_VALUE);
+        
+        COMMON_BUILDER.pop();
 
         COMMON_BUILDER.push("create");
 
