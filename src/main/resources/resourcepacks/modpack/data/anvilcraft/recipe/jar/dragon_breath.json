@@ -1,26 +1,22 @@
 {
-  "type": "ftbstuff:jar",
-  "input_fluids": [
+  "type": "create:mixing",
+  "ingredients": [
     {
+      "tag": "iceandfire:scales/dragon"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "type": "neoforge:single",
       "amount": 400,
       "fluid": "liquidsource:source"
     }
   ],
-  "input_items": [
-    {
-      "count": 1,
-      "tag": "iceandfire:scales/dragon"
-    },
-    {
-      "count": 1,
-      "item": "minecraft:glass_bottle"
-    }
-  ],
-  "output_items": [
+  "results": [
     {
       "count": 1,
       "id": "minecraft:dragon_breath"
     }
-  ],
-  "temperature": "normal"
+  ]
 }

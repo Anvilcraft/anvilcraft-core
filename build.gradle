@@ -95,6 +95,12 @@ repositories {
     maven {
         url = "https://cursemaven.com"
     }
+    maven {
+        url = "https://maven.createmod.net/"
+    }
+    maven { 
+        url = "https://maven.ithundxr.dev/snapshots" 
+    }
 }
 
 dependencies {
@@ -113,6 +119,7 @@ dependencies {
     compileOnly "maven.modrinth:G1hIVOrD:x99nCLTm"
     compileOnly "curse.maven:advanced-rocketry-beyond-1838543:10516748"
     compileOnly "vazkii.botania:botania-neoforge-1.21.1:454-SNAPSHOT"
+    compileOnly "com.simibubi.create:create-1.21.1:6.0.11-346"
     implementation "net.anvilcraft:anvillib-21-neoforge:1.4.2"
 }
 

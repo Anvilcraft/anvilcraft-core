@@ -20,7 +20,8 @@
     "MixinIngredient",
     "MixinAdAstraModUtils",
     "MixinPlanetsMenu",
-    "MixinPlanetBiomeCatalog"
+    "MixinPlanetBiomeCatalog",
+    "MixinBasinBlockEntity"
   ],
   "client": [
     "client.AccessorLoadingOverlay",

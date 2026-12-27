@@ -1,26 +1,18 @@
 {
-  "type": "ftbstuff:jar",
-  "input_fluids": [
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    { "item": "minecraft:ender_eye" },
+    { "item": "sandworm_mod:sandworm_tooth" },
     {
+      "type": "neoforge:tag",
       "amount": 4000,
       "tag": "c:experience"
     }
   ],
-  "input_items": [
+  "results": [
     {
-      "count": 1,
-      "item": "minecraft:ender_eye"
-    },
-    {
-      "count": 1,
-      "item": "sandworm_mod:sandworm_tooth"
-    }
-  ],
-  "output_items": [
-    {
-      "count": 1,
       "id": "endrem:sandworm_eye"
     }
-  ],
-  "temperature": "superheated"
+  ]
 }
