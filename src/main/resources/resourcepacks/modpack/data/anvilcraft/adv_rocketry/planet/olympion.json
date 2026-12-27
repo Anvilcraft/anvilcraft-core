@@ -6,6 +6,7 @@
   "orbital_distance": 50,
   "known": false,
   "warp_artifacts": [
-    "antarchy:big_bertha"
+    "antarchy:big_bertha",
+    "rats:idol_of_ratlantis"
   ]
 }
