@@ -259,6 +259,7 @@ public class ModpackRecipes {
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "brass_ingot_crafted_with_ingots"));
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("railcraft", "bronze_ingot_crafted_with_ingots"));
+        ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("crossroads", "base_materials/bronze_alloy_ingot"));
 
         ev.removeRecipeID(ResourceLocation.fromNamespaceAndPath("mekanismgenerators", "generator/wind"));
 
