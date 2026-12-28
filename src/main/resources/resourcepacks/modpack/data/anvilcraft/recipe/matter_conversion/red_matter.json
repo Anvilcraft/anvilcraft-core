@@ -4,7 +4,7 @@
   "input_fluid": {
     "amount": 1000,
     "ingredient": {
-      "fluid": "celestech:nebula_gas"
+      "fluid": "assemblylinemachines:dark_energy"
     }
   },
   "input_items": [
@@ -30,6 +30,13 @@
       "amount": 4,
       "ingredient": {
         "item": "projecte:aeternalis_fuel"
+      }
+    }
+    ,
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "assemblylinemachines:quark_matter"
       }
     }
   ],

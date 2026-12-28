@@ -375,6 +375,8 @@ public class ModpackRecipes {
         darkMatterMapper.addReplacement("celestech:dark_matter", "anvilcraft:dark_matter");
         ev.mapRecipes(darkMatterMapper);
 
+        ev.removeRecipesMatching(foreignRecipePredicate("assemblylinemachines:steel_ingot"));
+
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
         laserioRecipes(ev);

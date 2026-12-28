@@ -2,7 +2,7 @@
   "type": "oritech:particle_collision",
   "ingredients": [
     {
-      "item": "avaritia:neutron_nugget"
+      "item": "assemblylinemachines:miniature_black_hole"
     },
     {
       "item": "ae2:matter_ball"

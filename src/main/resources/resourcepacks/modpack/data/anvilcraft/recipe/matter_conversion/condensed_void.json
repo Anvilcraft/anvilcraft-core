@@ -1,0 +1,35 @@
+{
+    "type": "advanced_ae:reaction",
+    "input_energy": 20000,
+    "input_fluid": {
+        "amount": 1000,
+        "ingredient": {
+            "fluid": "celestech:nebula_gas"
+        }
+    },
+    "input_items": [
+        {
+            "amount": 4,
+            "ingredient": {
+                "item": "railcraft:void_dust"
+            }
+        },
+        {
+            "amount": 4,
+            "ingredient": {
+                "item": "molecularmanipulator:star_marrow_crystal"
+            }
+        },
+        {
+            "amount": 4,
+            "ingredient": {
+                "item": "avaritia:neutron_pile"
+            }
+        }
+    ],
+    "output": {
+        "#": 100,
+        "#t": "ae2:f",
+        "id": "assemblylinemachines:condensed_void"
+    }
+}
