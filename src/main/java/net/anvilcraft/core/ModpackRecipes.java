@@ -363,6 +363,10 @@ public class ModpackRecipes {
             ResourceLocation.fromNamespaceAndPath("adv_rocketry", "legacy/controlcircuitboard"),
             new InputReplaceRecipeMapper().replace("#minecraft:wooden_slabs", "#anvilcraft:control_circuit")
         );
+        ev.mapRecipeID(
+            ResourceLocation.fromNamespaceAndPath("adv_rocketry", "legacy/massdetector"),
+            new InputReplaceRecipeMapper().replace("#c:gems/dilithium", "adv_rocketry:titanium_aluminide_ingot")
+        );
 
         UniversalTagMapper darkMatterMapper = new UniversalTagMapper();
         darkMatterMapper.addPredicate(r -> r.id().getNamespace().equals("projecte"));
