@@ -1,0 +1,42 @@
+{
+  "type": "avaritia:shaped_table",
+  "key": {
+    "C": {
+      "item": "avaritia:infinity_catalyst"
+    },
+    "G": {
+      "item": "celestech:kilonova_gold"
+    },
+    "R": {
+      "item": "projecte:red_matter"
+    },
+    "D": {
+      "item": "draconicevolution:draconium_core"
+    },
+    "S": {
+      "item": "assemblylinemachines:strange_matter"
+    },
+    "T": {
+      "item": "beyonddimensions:shattered_space_time_crystallization"
+    },
+    "J": {
+      "item": "fdbosses:justice_core"
+    }
+  },
+  "pattern": [
+    "CSTGGGTSC",
+    "SR     RS",
+    "T       T",
+    "G   D   G",
+    "G  DJD  G",
+    "G   D   G",
+    "T       T",
+    "SR     RS",
+    "CSTGGGTSC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:crafting_core"
+  },
+  "tier": 4
+}

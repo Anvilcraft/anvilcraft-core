@@ -376,6 +376,7 @@ public class ModpackRecipes {
         ev.mapRecipes(darkMatterMapper);
 
         ev.removeRecipesMatching(foreignRecipePredicate("assemblylinemachines:steel_ingot"));
+        ev.removeRecipesMatching(foreignRecipePredicate("draconicevolution:crafting_core"));
 
         miningGadgetsRecipes(ev);
         buildingGadgetsRecipes(ev);
