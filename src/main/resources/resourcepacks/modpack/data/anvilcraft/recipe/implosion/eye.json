@@ -1,0 +1,23 @@
+{
+    "type": "modern_industrialization:implosion_compressor",
+    "eu": 128,
+    "duration": 20,
+    "item_inputs": [
+        {
+            "item": "minecraft:ender_eye",
+            "amount": 1
+        },
+        {
+            "item": "beyonddimensions:shattered_space_time_crystallization",
+            "amount": 8
+        },
+        {
+            "item": "infinity:iridescent_star",
+            "amount": 1
+        }
+    ],
+    "item_outputs": {
+        "item": "endrem:multiverse_eye",
+        "amount": 1
+    }
+}

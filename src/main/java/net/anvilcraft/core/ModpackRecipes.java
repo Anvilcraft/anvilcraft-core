@@ -75,19 +75,6 @@ public class ModpackRecipes {
                 .build()
         );
 
-        ev.registerRecipe(
-            new ShapedRecipeBuilder(
-                AnvilcraftCore.id("multiverse_eye"),
-                Util.stackFromRegistry(
-                    ResourceLocation.fromNamespaceAndPath("endrem", "multiverse_eye")
-                )
-            )
-                .ingredient('e', "minecraft:ender_eye")
-                .ingredient('f', "beyonddimensions:shattered_space_time_crystallization")
-                .pattern("fff", "fef", "fff")
-                .build()
-        );
-
         ev.registerRecipe(new ShapedRecipeBuilder(
                               AnvilcraftCore.id("olympian_eye"),
                               Util.stackFromRegistry(
