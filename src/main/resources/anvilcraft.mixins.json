@@ -21,7 +21,8 @@
     "MixinAdAstraModUtils",
     "MixinPlanetsMenu",
     "MixinPlanetBiomeCatalog",
-    "MixinBasinBlockEntity"
+    "MixinBasinBlockEntity",
+    "MixinJsonGrabber"
   ],
   "client": [
     "client.AccessorLoadingOverlay",

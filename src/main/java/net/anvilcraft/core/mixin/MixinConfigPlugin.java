@@ -40,6 +40,23 @@ public class MixinConfigPlugin implements IMixinConfigPlugin {
             return list.getModFileById("immersiveengineering") != null;
         } else if ("net.anvilcraft.core.mixin.MixinJsonEye".equals(mixinClassName)) {
             return list.getModFileById("endrem") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinJsonGrabber".equals(mixinClassName)) {
+            return list.getModFileById("infinity") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinSlotFluidHandler".equals(mixinClassName)
+                   || "net.anvilcraft.core.mixin.MixinMIFluidStorageFluidHandler".equals(
+                       mixinClassName
+                   )) {
+            return list.getModFileById("modern_industrialization") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinAdAstraModUtils".equals(mixinClassName)
+                   || "net.anvilcraft.core.mixin.MixinPlanetsMenu".equals(mixinClassName)
+                   || "net.anvilcraft.core.mixin.client.MixinPlanetsScreen".equals(
+                       mixinClassName
+                   )) {
+            return list.getModFileById("ad_astra") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinPlanetBiomeCatalog".equals(mixinClassName)) {
+            return list.getModFileById("adv_rocketry") != null;
+        } else if ("net.anvilcraft.core.mixin.MixinBasinBlockEntity".equals(mixinClassName)) {
+            return list.getModFileById("create") != null;
         }
         return true;
     }

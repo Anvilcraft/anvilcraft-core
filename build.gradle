@@ -117,6 +117,7 @@ dependencies {
     compileOnly "maven.modrinth:3ufwT9JF:9pnKHdCG" // AdAstra
     compileOnly "maven.modrinth:RgLrNK7l:SCkdlli6" //Common Storage
     compileOnly "maven.modrinth:G1hIVOrD:x99nCLTm"
+    compileOnly "maven.modrinth:KgKqTqPj:gsGU5AUf" // Infinite Dimensions
     compileOnly "curse.maven:advanced-rocketry-beyond-1838543:10516748"
     compileOnly "vazkii.botania:botania-neoforge-1.21.1:454-SNAPSHOT"
     compileOnly "com.simibubi.create:create-1.21.1:6.0.11-346"
